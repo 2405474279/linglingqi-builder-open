@@ -1,0 +1,17 @@
+.elementor ol.e-list:not([data-llq-list-markers="hidden"]) {
+	list-style-type: decimal;
+	padding-inline-start: 1.75em;
+}
+
+.elementor ol.e-list:not([data-llq-list-markers="hidden"]) > li.e-list-item {
+	display: list-item;
+}
+
+.elementor ol.e-list > li.e-list-item > .e-list-item__marker,
+.elementor .e-list[data-llq-list-markers="hidden"] > li.e-list-item > .e-list-item__marker {
+	display: none;
+}
+
+.elementor ul.e-list > li.e-list-item > .e-list-item__marker:not(:has(.elementor-element))::before {
+	content: "•";
+}

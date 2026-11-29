@@ -8611,15 +8611,17 @@ react_dom = __toESM(react_dom);
 
 //#endregion
 //#region packages/packages/libs/editor-controls/src/components/repeater/repeater-popover.tsx
-	var RepeaterPopover = ({ children, width, ...props }) => {
+	var RepeaterPopover = ({ children, width, dialogLabel, ...props }) => {
 		return /* @__PURE__ */ react.createElement(_elementor_ui.Popover, {
-			disablePortal: true,
-			disableEnforceFocus: true,
+			disablePortal: !dialogLabel,
+			disableEnforceFocus: !dialogLabel,
 			anchorOrigin: {
 				vertical: "bottom",
 				horizontal: "left"
 			},
-			slotProps: { paper: { sx: {
+			slotProps: { paper: {
+				...dialogLabel && { role: "dialog", "aria-modal": true, "aria-label": dialogLabel },
+				sx: {
 				marginBlockStart: .5,
 				width,
 				overflow: "visible"
@@ -35642,6 +35644,7 @@ Content: TiptapContent });
 				onOpen: () => setOpenItem(EMPTY_OPEN_ITEM),
 				onPopoverOpen: itemSettings.onPopoverOpen,
 				onPopoverClose: itemSettings.onPopoverClose,
+				dialogLabel: itemSettings.getDialogLabel?.({ value, index }),
 				showDuplicate,
 				showToggle,
 				showRemove,
@@ -35655,7 +35658,7 @@ Content: TiptapContent });
 			})));
 		})));
 	};
-	var RepeaterItem = ({ label, propDisabled, startIcon, children, removeItem, duplicateItem, toggleDisableItem, openOnMount, onOpen, onPopoverOpen, onPopoverClose, showDuplicate, showToggle, showRemove, disabled, actions, value }) => {
+	var RepeaterItem = ({ label, propDisabled, startIcon, children, removeItem, duplicateItem, toggleDisableItem, openOnMount, onOpen, onPopoverOpen, onPopoverClose, dialogLabel, showDuplicate, showToggle, showRemove, disabled, actions, value }) => {
 		const { popoverState, popoverProps, ref, setRef } = usePopover(openOnMount, () => {
 			onOpen();
 			onPopoverOpen?.(value);
@@ -35674,7 +35677,13 @@ Content: TiptapContent });
 			ref: setRef,
 			"aria-label": (0, _wordpress_i18n.__)("Open item", "elementor"),
 			...triggerProps,
+			...dialogLabel && { "aria-label": dialogLabel, "aria-haspopup": "dialog" },
 			onClick: (e) => {
+				if (dialogLabel) {
+					// The tag invokes this handler on keydown. Consume that key before the dialog receives focus.
+					if ("keydown" === e.type) e.preventDefault();
+					e.currentTarget.focus();
+				}
 				triggerProps.onClick(e);
 				if (!popoverState.isOpen) onPopoverOpen?.(value);
 			},
@@ -35704,6 +35713,7 @@ Content: TiptapContent });
 		}), /* @__PURE__ */ react.createElement(RepeaterPopover, {
 			width: ref?.getBoundingClientRect().width,
 			...popoverProps,
+			dialogLabel,
 			anchorEl: ref
 		}, /* @__PURE__ */ react.createElement(_elementor_ui.Box, null, children({ anchorEl: ref }))));
 	};

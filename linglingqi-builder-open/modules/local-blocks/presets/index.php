@@ -1,6 +1,7 @@
-
 <?php
 
+use Elementor\Modules\AtomicWidgets\Elements\Atomic_Specifications\Specification_Row_Array_Prop_Type;
+use Elementor\Modules\AtomicWidgets\Elements\Atomic_Specifications\Specification_Row_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Background_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Classes_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Color_Prop_Type;
@@ -10,6 +11,7 @@ use Elementor\Modules\AtomicWidgets\PropTypes\Flex_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Image_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Image_Src_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Link_Prop_Type;
+use Elementor\Modules\AtomicWidgets\PropTypes\Primitives\Boolean_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Primitives\Number_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Primitives\String_Prop_Type;
 use Elementor\Modules\AtomicWidgets\PropTypes\Size_Prop_Type;
@@ -45,7 +47,7 @@ $node = static function ( string $type, array $settings, array $props, array $ch
 		'elements' => $children,
 	];
 
-	if ( 'e-flexbox' !== $type ) {
+	if ( ! in_array( $type, [ 'e-flexbox', 'e-list', 'e-list-item', 'e-list-item-content', 'e-list-item-marker' ], true ) ) {
 		$element['elType'] = 'widget';
 		$element['widgetType'] = $type;
 	}
@@ -246,6 +248,82 @@ $cta = $flex( [
 	'padding' => $padding( 24, 16 ),
 ], 'section' );
 
+$application_list = $node(
+	'e-list',
+	[ 'tag' => $string( 'ul' ), 'show_markers' => Boolean_Prop_Type::generate( true ) ],
+	[ 'margin' => $size( 0 ), 'padding' => $padding( 0, 20 ) ],
+	array_map( static function ( string $application ) use ( $node, $paragraph ): array {
+		return $node(
+			'e-list-item',
+			[ 'show_markers' => Boolean_Prop_Type::generate( true ) ],
+			[],
+			[ $node( 'e-list-item-content', [], [], [ $paragraph( $application ) ] ) ]
+		);
+	}, [
+		__( '自动化产线的定量输送', 'elementor' ),
+		__( '封闭循环系统的液体转移', 'elementor' ),
+		__( '试验台的低流量循环与采样', 'elementor' ),
+	] )
+);
+
+$inquiry = $flex( [
+	$heading( __( '准备询价', 'elementor' ), 28 ),
+	$paragraph( __( '请准备型号、数量和交付地区。若已有要求，也可补充介质、温度、压力和期望交期。', 'elementor' ) ),
+	$button( __( '联系销售（示例）', 'elementor' ), 'mailto:sales@example.com' ),
+], [
+	'gap' => $size( 16 ),
+	'background' => $background( '#eff4ff' ),
+	'border-radius' => $size( 16 ),
+	'padding' => $padding( 28, 24 ),
+] + $stack, [ 'padding' => $padding( 20, 16 ) ], 'section' );
+
+$capabilities = $flex( [
+	$flex( [ $image( 'certificate-placeholder', __( '资质文件示意图（占位）', 'elementor' ) ) ], $equal_width + $stack, $mobile_full ),
+	$flex( [
+		$heading( __( '资质与能力（占位）', 'elementor' ), 26 ),
+		$paragraph( __( '证书名称（占位）、发证机构（占位）及检测范围（占位）。请用经核实的正式资料替换。', 'elementor' ) ),
+		$button( __( '核验链接（占位）', 'elementor' ), 'https://example.com/' ),
+	], $equal_width + [ 'gap' => $size( 12 ) ] + $stack, $mobile_full ),
+], [
+	'width' => $size( 100, '%' ),
+	'gap' => $size( 24 ),
+	'align-items' => $string( 'center' ),
+	'padding' => $padding( 20, 0 ),
+], $single_column, 'section' );
+
+$spec_rows = [
+	[ __( '识别信息', 'elementor' ), __( '型号', 'elementor' ), 'PX-40-LC-316L-24V-EXAMPLE-SERIES' ],
+	[ '', __( '接液材质', 'elementor' ), __( '316L 不锈钢（示例）', 'elementor' ) ],
+	[ __( '运行范围', 'elementor' ), __( '输送流量', 'elementor' ), __( '2–18 L/min（随工况变化）', 'elementor' ) ],
+	[ '', __( '介质温度', 'elementor' ), '5–60 °C' ],
+];
+$product = $flex( [
+	$flex( [
+		$flex( [ $image( 'precision-pump', __( 'PX-40 精密泵产品示意图', 'elementor' ) ) ], $equal_width + $stack, $mobile_full ),
+		$flex( [
+			$heading( __( 'PX-40 精密泵', 'elementor' ), 36, [], 'h1' ),
+			$paragraph( __( '用于定量输送和循环系统的精密泵详情页示例。产品图片、名称及参数均为演示资料。', 'elementor' ) ),
+			$button( __( '咨询产品与交期（示例）', 'elementor' ), 'mailto:sales@example.com' ),
+		], $equal_width + [ 'gap' => $size( 14 ) ] + $stack, $mobile_full ),
+	], [ 'gap' => $size( 24 ), 'align-items' => $string( 'center' ), 'padding' => $size( 0 ) ], $single_column ),
+	$node( 'e-specifications', [
+		'caption' => $string( __( '产品规格（示例）', 'elementor' ) ),
+		'parameter-heading' => $string( __( '参数', 'elementor' ) ),
+		'value-heading' => $string( __( '规格值', 'elementor' ) ),
+		'rows' => Specification_Row_Array_Prop_Type::generate( array_map( static function ( array $row ): array {
+			return Specification_Row_Prop_Type::row( $row[1], $row[2], $row[0] );
+		}, $spec_rows ) ),
+	], [ 'width' => $size( 100, '%' ) ] ),
+	$heading( __( '应用场景', 'elementor' ), 24 ),
+	$application_list,
+], [
+	'gap' => $size( 20 ),
+	'padding' => $padding( 24, 16 ),
+] + $stack, [
+	'gap' => $size( 14 ),
+	'padding' => $padding( 16, 12 ),
+], 'section' );
+
 return [
 	'image-text' => [
 		'title' => __( '图文双栏', 'elementor' ),
@@ -262,6 +340,18 @@ return [
 	'cta' => [
 		'title' => __( '双按钮 CTA', 'elementor' ),
 		'model' => $cta,
+	],
+	'product-details' => [
+		'title' => __( '产品详情', 'elementor' ),
+		'model' => $product,
+	],
+	'capabilities' => [
+		'title' => __( '资质与能力', 'elementor' ),
+		'model' => $capabilities,
+	],
+	'inquiry' => [
+		'title' => __( '询价入口', 'elementor' ),
+		'model' => $inquiry,
 	],
 ];
 

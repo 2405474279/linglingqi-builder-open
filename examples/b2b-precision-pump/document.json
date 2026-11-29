@@ -1,0 +1,2582 @@
+{
+  "version": "0.4",
+  "title": "精密泵产品详情示范",
+  "type": "page",
+  "page_settings": {
+    "template": "elementor_canvas"
+  },
+  "content": [
+    {
+      "id": "3a8905e6f1f98da8",
+      "elType": "e-flexbox",
+      "settings": {
+        "classes": {
+          "$$type": "classes",
+          "value": [
+            "e-3a8905e6f1f98da8-6dcfebb"
+          ]
+        },
+        "tag": {
+          "$$type": "string",
+          "value": "section"
+        }
+      },
+      "elements": [
+        {
+          "id": "a9e361cd688b345a",
+          "elType": "e-flexbox",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-a9e361cd688b345a-2162d23"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "div"
+            }
+          },
+          "elements": [
+            {
+              "id": "76db23b4caea4871",
+              "elType": "e-flexbox",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-76db23b4caea4871-68cf042"
+                  ]
+                },
+                "tag": {
+                  "$$type": "string",
+                  "value": "div"
+                }
+              },
+              "elements": [
+                {
+                  "id": "8338cfde69134e64",
+                  "elType": "widget",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-8338cfde69134e64-593264c"
+                      ]
+                    },
+                    "image": {
+                      "$$type": "image",
+                      "value": {
+                        "src": {
+                          "$$type": "image-src",
+                          "value": {
+                            "url": {
+                              "$$type": "url",
+                              "value": "https://example.invalid/linglingqi-builder-open/assets/images/linglingqi-presets/precision-pump.jpg"
+                            },
+                            "alt": {
+                              "$$type": "string",
+                              "value": "PX-40 精密泵产品示意图"
+                            }
+                          }
+                        },
+                        "size": {
+                          "$$type": "string",
+                          "value": "full"
+                        }
+                      }
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "e-image",
+                  "styles": {
+                    "e-8338cfde69134e64-593264c": {
+                      "id": "e-8338cfde69134e64-593264c",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": {
+                            "width": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 100,
+                                "unit": "%"
+                              }
+                            },
+                            "aspect-ratio": {
+                              "$$type": "string",
+                              "value": "3 / 2"
+                            },
+                            "object-fit": {
+                              "$$type": "string",
+                              "value": "cover"
+                            },
+                            "border-radius": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 12,
+                                "unit": "px"
+                              }
+                            }
+                          },
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                }
+              ],
+              "isInner": false,
+              "styles": {
+                "e-76db23b4caea4871-68cf042": {
+                  "id": "e-76db23b4caea4871-68cf042",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 100,
+                            "unit": "%"
+                          }
+                        },
+                        "min-width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "padding": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "display": {
+                          "$$type": "string",
+                          "value": "flex"
+                        },
+                        "flex-direction": {
+                          "$$type": "string",
+                          "value": "column"
+                        },
+                        "flex": {
+                          "$$type": "flex",
+                          "value": {
+                            "flexGrow": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexShrink": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexBasis": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 0,
+                                "unit": "%"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    },
+                    {
+                      "meta": {
+                        "breakpoint": "mobile",
+                        "state": null
+                      },
+                      "props": {
+                        "width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 100,
+                            "unit": "%"
+                          }
+                        },
+                        "flex": {
+                          "$$type": "flex",
+                          "value": {
+                            "flexGrow": {
+                              "$$type": "number",
+                              "value": 0
+                            },
+                            "flexShrink": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexBasis": {
+                              "$$type": "size",
+                              "value": {
+                                "size": "",
+                                "unit": "auto"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            },
+            {
+              "id": "7c5b971b8f28e2d7",
+              "elType": "e-flexbox",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-7c5b971b8f28e2d7-ab7c7a2"
+                  ]
+                },
+                "tag": {
+                  "$$type": "string",
+                  "value": "div"
+                }
+              },
+              "elements": [
+                {
+                  "id": "8778aa664e889596",
+                  "elType": "widget",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-8778aa664e889596-d794f8a"
+                      ]
+                    },
+                    "tag": {
+                      "$$type": "string",
+                      "value": "h1"
+                    },
+                    "title": {
+                      "$$type": "escaped-html",
+                      "value": "PX-40 精密泵"
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "e-heading",
+                  "styles": {
+                    "e-8778aa664e889596-d794f8a": {
+                      "id": "e-8778aa664e889596-d794f8a",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": {
+                            "font-weight": {
+                              "$$type": "string",
+                              "value": "700"
+                            },
+                            "font-size": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 36,
+                                "unit": "px"
+                              }
+                            },
+                            "color": {
+                              "$$type": "color",
+                              "value": "#172641"
+                            },
+                            "line-height": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 1.2,
+                                "unit": "em"
+                              }
+                            },
+                            "margin": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 0,
+                                "unit": "px"
+                              }
+                            }
+                          },
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                },
+                {
+                  "id": "d70e0ea2bde5816d",
+                  "elType": "widget",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-d70e0ea2bde5816d-30d372a"
+                      ]
+                    },
+                    "paragraph": {
+                      "$$type": "escaped-html",
+                      "value": "用于定量输送和循环系统的精密泵详情页示例。产品图片、名称及参数均为演示资料。"
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "e-paragraph",
+                  "styles": {
+                    "e-d70e0ea2bde5816d-30d372a": {
+                      "id": "e-d70e0ea2bde5816d-30d372a",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": {
+                            "font-size": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 16,
+                                "unit": "px"
+                              }
+                            },
+                            "color": {
+                              "$$type": "color",
+                              "value": "#45556d"
+                            },
+                            "line-height": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 1.65,
+                                "unit": "em"
+                              }
+                            },
+                            "margin": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 0,
+                                "unit": "px"
+                              }
+                            }
+                          },
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                },
+                {
+                  "id": "20ac43179d8c1782",
+                  "elType": "widget",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-20ac43179d8c1782-8acbbde"
+                      ]
+                    },
+                    "text": {
+                      "$$type": "escaped-html",
+                      "value": "咨询产品与交期（示例）"
+                    },
+                    "link": {
+                      "$$type": "link",
+                      "value": {
+                        "destination": {
+                          "$$type": "url",
+                          "value": "mailto:sales@example.com"
+                        },
+                        "tag": {
+                          "$$type": "string",
+                          "value": "a"
+                        }
+                      }
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "e-button",
+                  "styles": {
+                    "e-20ac43179d8c1782-8acbbde": {
+                      "id": "e-20ac43179d8c1782-8acbbde",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": {
+                            "font-weight": {
+                              "$$type": "string",
+                              "value": "600"
+                            },
+                            "color": {
+                              "$$type": "color",
+                              "value": "#ffffff"
+                            },
+                            "text-decoration": {
+                              "$$type": "string",
+                              "value": "none"
+                            },
+                            "padding": {
+                              "$$type": "dimensions",
+                              "value": {
+                                "block-start": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 12,
+                                    "unit": "px"
+                                  }
+                                },
+                                "inline-end": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 24,
+                                    "unit": "px"
+                                  }
+                                },
+                                "block-end": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 12,
+                                    "unit": "px"
+                                  }
+                                },
+                                "inline-start": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 24,
+                                    "unit": "px"
+                                  }
+                                }
+                              }
+                            },
+                            "border-radius": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 8,
+                                "unit": "px"
+                              }
+                            },
+                            "background": {
+                              "$$type": "background",
+                              "value": {
+                                "color": {
+                                  "$$type": "color",
+                                  "value": "#2452bf"
+                                }
+                              }
+                            }
+                          },
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                }
+              ],
+              "isInner": false,
+              "styles": {
+                "e-7c5b971b8f28e2d7-ab7c7a2": {
+                  "id": "e-7c5b971b8f28e2d7-ab7c7a2",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 100,
+                            "unit": "%"
+                          }
+                        },
+                        "min-width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "padding": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "display": {
+                          "$$type": "string",
+                          "value": "flex"
+                        },
+                        "flex-direction": {
+                          "$$type": "string",
+                          "value": "column"
+                        },
+                        "gap": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 14,
+                            "unit": "px"
+                          }
+                        },
+                        "flex": {
+                          "$$type": "flex",
+                          "value": {
+                            "flexGrow": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexShrink": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexBasis": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 0,
+                                "unit": "%"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    },
+                    {
+                      "meta": {
+                        "breakpoint": "mobile",
+                        "state": null
+                      },
+                      "props": {
+                        "width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 100,
+                            "unit": "%"
+                          }
+                        },
+                        "flex": {
+                          "$$type": "flex",
+                          "value": {
+                            "flexGrow": {
+                              "$$type": "number",
+                              "value": 0
+                            },
+                            "flexShrink": {
+                              "$$type": "number",
+                              "value": 1
+                            },
+                            "flexBasis": {
+                              "$$type": "size",
+                              "value": {
+                                "size": "",
+                                "unit": "auto"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            }
+          ],
+          "isInner": false,
+          "styles": {
+            "e-a9e361cd688b345a-2162d23": {
+              "id": "e-a9e361cd688b345a-2162d23",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "padding": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "display": {
+                      "$$type": "string",
+                      "value": "flex"
+                    },
+                    "flex-direction": {
+                      "$$type": "string",
+                      "value": "row"
+                    },
+                    "gap": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    },
+                    "align-items": {
+                      "$$type": "string",
+                      "value": "center"
+                    }
+                  },
+                  "custom_css": null
+                },
+                {
+                  "meta": {
+                    "breakpoint": "mobile",
+                    "state": null
+                  },
+                  "props": {
+                    "flex-direction": {
+                      "$$type": "string",
+                      "value": "column"
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "c5d1740dd8b6a7b5",
+          "elType": "widget",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-c5d1740dd8b6a7b5-0e633a9"
+              ]
+            },
+            "caption": {
+              "$$type": "string",
+              "value": "产品规格（示例）"
+            },
+            "parameter-heading": {
+              "$$type": "string",
+              "value": "参数"
+            },
+            "value-heading": {
+              "$$type": "string",
+              "value": "规格值"
+            },
+            "rows": {
+              "$$type": "llq-specification-row-array",
+              "value": [
+                {
+                  "$$type": "llq-specification-row",
+                  "value": {
+                    "group": {
+                      "$$type": "string",
+                      "value": "识别信息"
+                    },
+                    "parameter": {
+                      "$$type": "string",
+                      "value": "型号"
+                    },
+                    "value": {
+                      "$$type": "string",
+                      "value": "PX-40-LC-316L-24V-EXAMPLE-SERIES"
+                    }
+                  }
+                },
+                {
+                  "$$type": "llq-specification-row",
+                  "value": {
+                    "group": {
+                      "$$type": "string",
+                      "value": ""
+                    },
+                    "parameter": {
+                      "$$type": "string",
+                      "value": "接液材质"
+                    },
+                    "value": {
+                      "$$type": "string",
+                      "value": "316L 不锈钢（示例）"
+                    }
+                  }
+                },
+                {
+                  "$$type": "llq-specification-row",
+                  "value": {
+                    "group": {
+                      "$$type": "string",
+                      "value": "运行范围"
+                    },
+                    "parameter": {
+                      "$$type": "string",
+                      "value": "输送流量"
+                    },
+                    "value": {
+                      "$$type": "string",
+                      "value": "2–18 L/min（随工况变化）"
+                    }
+                  }
+                },
+                {
+                  "$$type": "llq-specification-row",
+                  "value": {
+                    "group": {
+                      "$$type": "string",
+                      "value": ""
+                    },
+                    "parameter": {
+                      "$$type": "string",
+                      "value": "介质温度"
+                    },
+                    "value": {
+                      "$$type": "string",
+                      "value": "5–60 °C"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "elements": [],
+          "widgetType": "e-specifications",
+          "styles": {
+            "e-c5d1740dd8b6a7b5-0e633a9": {
+              "id": "e-c5d1740dd8b6a7b5-0e633a9",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 100,
+                        "unit": "%"
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "ad9c181dcd4dc1b2",
+          "elType": "widget",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-ad9c181dcd4dc1b2-b21acca"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "h2"
+            },
+            "title": {
+              "$$type": "escaped-html",
+              "value": "应用场景"
+            }
+          },
+          "elements": [],
+          "widgetType": "e-heading",
+          "styles": {
+            "e-ad9c181dcd4dc1b2-b21acca": {
+              "id": "e-ad9c181dcd4dc1b2-b21acca",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "font-weight": {
+                      "$$type": "string",
+                      "value": "700"
+                    },
+                    "font-size": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    },
+                    "color": {
+                      "$$type": "color",
+                      "value": "#172641"
+                    },
+                    "line-height": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 1.2,
+                        "unit": "em"
+                      }
+                    },
+                    "margin": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "9a0f4e9d3ba750c8",
+          "elType": "e-list",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-9a0f4e9d3ba750c8-d03a2fc"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "ul"
+            },
+            "show_markers": {
+              "$$type": "boolean",
+              "value": true
+            }
+          },
+          "elements": [
+            {
+              "id": "9111adca91c13a8e",
+              "elType": "e-list-item",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-9111adca91c13a8e-f0383cf"
+                  ]
+                },
+                "show_markers": {
+                  "$$type": "boolean",
+                  "value": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "261aa43",
+                  "elType": "e-list-item-marker",
+                  "elements": [],
+                  "isInner": false,
+                  "isLocked": true,
+                  "version": "0.0"
+                },
+                {
+                  "id": "2f1d9093099374b1",
+                  "elType": "e-list-item-content",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-2f1d9093099374b1-69aebd7"
+                      ]
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "cfc1b379b2e53498",
+                      "elType": "widget",
+                      "settings": {
+                        "classes": {
+                          "$$type": "classes",
+                          "value": [
+                            "e-cfc1b379b2e53498-5b6b75c"
+                          ]
+                        },
+                        "paragraph": {
+                          "$$type": "escaped-html",
+                          "value": "自动化产线的定量输送"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "e-paragraph",
+                      "styles": {
+                        "e-cfc1b379b2e53498-5b6b75c": {
+                          "id": "e-cfc1b379b2e53498-5b6b75c",
+                          "type": "class",
+                          "label": "preset",
+                          "variants": [
+                            {
+                              "meta": {
+                                "breakpoint": "desktop",
+                                "state": null
+                              },
+                              "props": {
+                                "font-size": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 16,
+                                    "unit": "px"
+                                  }
+                                },
+                                "color": {
+                                  "$$type": "color",
+                                  "value": "#45556d"
+                                },
+                                "line-height": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 1.65,
+                                    "unit": "em"
+                                  }
+                                },
+                                "margin": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 0,
+                                    "unit": "px"
+                                  }
+                                }
+                              },
+                              "custom_css": null
+                            }
+                          ]
+                        }
+                      },
+                      "version": "0.0"
+                    }
+                  ],
+                  "isInner": false,
+                  "isLocked": true,
+                  "styles": {
+                    "e-2f1d9093099374b1-69aebd7": {
+                      "id": "e-2f1d9093099374b1-69aebd7",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": [],
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                }
+              ],
+              "isInner": false,
+              "isLocked": true,
+              "styles": {
+                "e-9111adca91c13a8e-f0383cf": {
+                  "id": "e-9111adca91c13a8e-f0383cf",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": [],
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            },
+            {
+              "id": "b300faa668b22ef1",
+              "elType": "e-list-item",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-b300faa668b22ef1-a64bc86"
+                  ]
+                },
+                "show_markers": {
+                  "$$type": "boolean",
+                  "value": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "913c2c4",
+                  "elType": "e-list-item-marker",
+                  "elements": [],
+                  "isInner": false,
+                  "isLocked": true,
+                  "version": "0.0"
+                },
+                {
+                  "id": "5dff1bb80a1f2945",
+                  "elType": "e-list-item-content",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-5dff1bb80a1f2945-cbff5c8"
+                      ]
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "a6df19c2726eda1a",
+                      "elType": "widget",
+                      "settings": {
+                        "classes": {
+                          "$$type": "classes",
+                          "value": [
+                            "e-a6df19c2726eda1a-4b24ea6"
+                          ]
+                        },
+                        "paragraph": {
+                          "$$type": "escaped-html",
+                          "value": "封闭循环系统的液体转移"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "e-paragraph",
+                      "styles": {
+                        "e-a6df19c2726eda1a-4b24ea6": {
+                          "id": "e-a6df19c2726eda1a-4b24ea6",
+                          "type": "class",
+                          "label": "preset",
+                          "variants": [
+                            {
+                              "meta": {
+                                "breakpoint": "desktop",
+                                "state": null
+                              },
+                              "props": {
+                                "font-size": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 16,
+                                    "unit": "px"
+                                  }
+                                },
+                                "color": {
+                                  "$$type": "color",
+                                  "value": "#45556d"
+                                },
+                                "line-height": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 1.65,
+                                    "unit": "em"
+                                  }
+                                },
+                                "margin": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 0,
+                                    "unit": "px"
+                                  }
+                                }
+                              },
+                              "custom_css": null
+                            }
+                          ]
+                        }
+                      },
+                      "version": "0.0"
+                    }
+                  ],
+                  "isInner": false,
+                  "isLocked": true,
+                  "styles": {
+                    "e-5dff1bb80a1f2945-cbff5c8": {
+                      "id": "e-5dff1bb80a1f2945-cbff5c8",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": [],
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                }
+              ],
+              "isInner": false,
+              "isLocked": true,
+              "styles": {
+                "e-b300faa668b22ef1-a64bc86": {
+                  "id": "e-b300faa668b22ef1-a64bc86",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": [],
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            },
+            {
+              "id": "1c701c4c3e1fad62",
+              "elType": "e-list-item",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-1c701c4c3e1fad62-2b3d8df"
+                  ]
+                },
+                "show_markers": {
+                  "$$type": "boolean",
+                  "value": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "8cba217",
+                  "elType": "e-list-item-marker",
+                  "elements": [],
+                  "isInner": false,
+                  "isLocked": true,
+                  "version": "0.0"
+                },
+                {
+                  "id": "92d0593292e0199d",
+                  "elType": "e-list-item-content",
+                  "settings": {
+                    "classes": {
+                      "$$type": "classes",
+                      "value": [
+                        "e-92d0593292e0199d-d112510"
+                      ]
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "219e0eeb21115d4c",
+                      "elType": "widget",
+                      "settings": {
+                        "classes": {
+                          "$$type": "classes",
+                          "value": [
+                            "e-219e0eeb21115d4c-077819d"
+                          ]
+                        },
+                        "paragraph": {
+                          "$$type": "escaped-html",
+                          "value": "试验台的低流量循环与采样"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "e-paragraph",
+                      "styles": {
+                        "e-219e0eeb21115d4c-077819d": {
+                          "id": "e-219e0eeb21115d4c-077819d",
+                          "type": "class",
+                          "label": "preset",
+                          "variants": [
+                            {
+                              "meta": {
+                                "breakpoint": "desktop",
+                                "state": null
+                              },
+                              "props": {
+                                "font-size": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 16,
+                                    "unit": "px"
+                                  }
+                                },
+                                "color": {
+                                  "$$type": "color",
+                                  "value": "#45556d"
+                                },
+                                "line-height": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 1.65,
+                                    "unit": "em"
+                                  }
+                                },
+                                "margin": {
+                                  "$$type": "size",
+                                  "value": {
+                                    "size": 0,
+                                    "unit": "px"
+                                  }
+                                }
+                              },
+                              "custom_css": null
+                            }
+                          ]
+                        }
+                      },
+                      "version": "0.0"
+                    }
+                  ],
+                  "isInner": false,
+                  "isLocked": true,
+                  "styles": {
+                    "e-92d0593292e0199d-d112510": {
+                      "id": "e-92d0593292e0199d-d112510",
+                      "type": "class",
+                      "label": "preset",
+                      "variants": [
+                        {
+                          "meta": {
+                            "breakpoint": "desktop",
+                            "state": null
+                          },
+                          "props": [],
+                          "custom_css": null
+                        }
+                      ]
+                    }
+                  },
+                  "version": "0.0"
+                }
+              ],
+              "isInner": false,
+              "isLocked": true,
+              "styles": {
+                "e-1c701c4c3e1fad62-2b3d8df": {
+                  "id": "e-1c701c4c3e1fad62-2b3d8df",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": [],
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            }
+          ],
+          "isInner": false,
+          "styles": {
+            "e-9a0f4e9d3ba750c8-d03a2fc": {
+              "id": "e-9a0f4e9d3ba750c8-d03a2fc",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "padding": {
+                      "$$type": "dimensions",
+                      "value": {
+                        "block-start": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "inline-end": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 20,
+                            "unit": "px"
+                          }
+                        },
+                        "block-end": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        },
+                        "inline-start": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 20,
+                            "unit": "px"
+                          }
+                        }
+                      }
+                    },
+                    "margin": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        }
+      ],
+      "isInner": false,
+      "styles": {
+        "e-3a8905e6f1f98da8-6dcfebb": {
+          "id": "e-3a8905e6f1f98da8-6dcfebb",
+          "type": "class",
+          "label": "preset",
+          "variants": [
+            {
+              "meta": {
+                "breakpoint": "desktop",
+                "state": null
+              },
+              "props": {
+                "width": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 100,
+                    "unit": "%"
+                  }
+                },
+                "padding": {
+                  "$$type": "dimensions",
+                  "value": {
+                    "block-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    },
+                    "block-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    }
+                  }
+                },
+                "display": {
+                  "$$type": "string",
+                  "value": "flex"
+                },
+                "flex-direction": {
+                  "$$type": "string",
+                  "value": "column"
+                },
+                "gap": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 20,
+                    "unit": "px"
+                  }
+                }
+              },
+              "custom_css": null
+            },
+            {
+              "meta": {
+                "breakpoint": "mobile",
+                "state": null
+              },
+              "props": {
+                "padding": {
+                  "$$type": "dimensions",
+                  "value": {
+                    "block-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 12,
+                        "unit": "px"
+                      }
+                    },
+                    "block-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 12,
+                        "unit": "px"
+                      }
+                    }
+                  }
+                },
+                "gap": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 14,
+                    "unit": "px"
+                  }
+                }
+              },
+              "custom_css": null
+            }
+          ]
+        }
+      },
+      "version": "0.0"
+    },
+    {
+      "id": "e699db88f013504d",
+      "elType": "e-flexbox",
+      "settings": {
+        "classes": {
+          "$$type": "classes",
+          "value": [
+            "e-e699db88f013504d-5d17d24"
+          ]
+        },
+        "tag": {
+          "$$type": "string",
+          "value": "section"
+        }
+      },
+      "elements": [
+        {
+          "id": "c501425ecf19a243",
+          "elType": "e-flexbox",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-c501425ecf19a243-522a85e"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "div"
+            }
+          },
+          "elements": [
+            {
+              "id": "d91bf67529135c79",
+              "elType": "widget",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-d91bf67529135c79-dc4a642"
+                  ]
+                },
+                "image": {
+                  "$$type": "image",
+                  "value": {
+                    "src": {
+                      "$$type": "image-src",
+                      "value": {
+                        "url": {
+                          "$$type": "url",
+                          "value": "https://example.invalid/linglingqi-builder-open/assets/images/linglingqi-presets/certificate-placeholder.jpg"
+                        },
+                        "alt": {
+                          "$$type": "string",
+                          "value": "资质文件示意图（占位）"
+                        }
+                      }
+                    },
+                    "size": {
+                      "$$type": "string",
+                      "value": "full"
+                    }
+                  }
+                }
+              },
+              "elements": [],
+              "widgetType": "e-image",
+              "styles": {
+                "e-d91bf67529135c79-dc4a642": {
+                  "id": "e-d91bf67529135c79-dc4a642",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "width": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 100,
+                            "unit": "%"
+                          }
+                        },
+                        "aspect-ratio": {
+                          "$$type": "string",
+                          "value": "3 / 2"
+                        },
+                        "object-fit": {
+                          "$$type": "string",
+                          "value": "cover"
+                        },
+                        "border-radius": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 12,
+                            "unit": "px"
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            }
+          ],
+          "isInner": false,
+          "styles": {
+            "e-c501425ecf19a243-522a85e": {
+              "id": "e-c501425ecf19a243-522a85e",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 100,
+                        "unit": "%"
+                      }
+                    },
+                    "min-width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "padding": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "display": {
+                      "$$type": "string",
+                      "value": "flex"
+                    },
+                    "flex-direction": {
+                      "$$type": "string",
+                      "value": "column"
+                    },
+                    "flex": {
+                      "$$type": "flex",
+                      "value": {
+                        "flexGrow": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexShrink": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexBasis": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "%"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "custom_css": null
+                },
+                {
+                  "meta": {
+                    "breakpoint": "mobile",
+                    "state": null
+                  },
+                  "props": {
+                    "width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 100,
+                        "unit": "%"
+                      }
+                    },
+                    "flex": {
+                      "$$type": "flex",
+                      "value": {
+                        "flexGrow": {
+                          "$$type": "number",
+                          "value": 0
+                        },
+                        "flexShrink": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexBasis": {
+                          "$$type": "size",
+                          "value": {
+                            "size": "",
+                            "unit": "auto"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "fbc961a230e1f9a9",
+          "elType": "e-flexbox",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-fbc961a230e1f9a9-827a9e9"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "div"
+            }
+          },
+          "elements": [
+            {
+              "id": "a09b816202a54844",
+              "elType": "widget",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-a09b816202a54844-6450d7c"
+                  ]
+                },
+                "tag": {
+                  "$$type": "string",
+                  "value": "h2"
+                },
+                "title": {
+                  "$$type": "escaped-html",
+                  "value": "资质与能力（占位）"
+                }
+              },
+              "elements": [],
+              "widgetType": "e-heading",
+              "styles": {
+                "e-a09b816202a54844-6450d7c": {
+                  "id": "e-a09b816202a54844-6450d7c",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "font-weight": {
+                          "$$type": "string",
+                          "value": "700"
+                        },
+                        "font-size": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 26,
+                            "unit": "px"
+                          }
+                        },
+                        "color": {
+                          "$$type": "color",
+                          "value": "#172641"
+                        },
+                        "line-height": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 1.2,
+                            "unit": "em"
+                          }
+                        },
+                        "margin": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            },
+            {
+              "id": "017898f0f759d219",
+              "elType": "widget",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-017898f0f759d219-20b2e64"
+                  ]
+                },
+                "paragraph": {
+                  "$$type": "escaped-html",
+                  "value": "证书名称（占位）、发证机构（占位）及检测范围（占位）。请用经核实的正式资料替换。"
+                }
+              },
+              "elements": [],
+              "widgetType": "e-paragraph",
+              "styles": {
+                "e-017898f0f759d219-20b2e64": {
+                  "id": "e-017898f0f759d219-20b2e64",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "font-size": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 16,
+                            "unit": "px"
+                          }
+                        },
+                        "color": {
+                          "$$type": "color",
+                          "value": "#45556d"
+                        },
+                        "line-height": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 1.65,
+                            "unit": "em"
+                          }
+                        },
+                        "margin": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "px"
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            },
+            {
+              "id": "d031704ae9f3ab28",
+              "elType": "widget",
+              "settings": {
+                "classes": {
+                  "$$type": "classes",
+                  "value": [
+                    "e-d031704ae9f3ab28-3366a59"
+                  ]
+                },
+                "text": {
+                  "$$type": "escaped-html",
+                  "value": "核验链接（占位）"
+                },
+                "link": {
+                  "$$type": "link",
+                  "value": {
+                    "destination": {
+                      "$$type": "url",
+                      "value": "https://example.com/"
+                    },
+                    "tag": {
+                      "$$type": "string",
+                      "value": "a"
+                    }
+                  }
+                }
+              },
+              "elements": [],
+              "widgetType": "e-button",
+              "styles": {
+                "e-d031704ae9f3ab28-3366a59": {
+                  "id": "e-d031704ae9f3ab28-3366a59",
+                  "type": "class",
+                  "label": "preset",
+                  "variants": [
+                    {
+                      "meta": {
+                        "breakpoint": "desktop",
+                        "state": null
+                      },
+                      "props": {
+                        "font-weight": {
+                          "$$type": "string",
+                          "value": "600"
+                        },
+                        "color": {
+                          "$$type": "color",
+                          "value": "#ffffff"
+                        },
+                        "text-decoration": {
+                          "$$type": "string",
+                          "value": "none"
+                        },
+                        "padding": {
+                          "$$type": "dimensions",
+                          "value": {
+                            "block-start": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 12,
+                                "unit": "px"
+                              }
+                            },
+                            "inline-end": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 24,
+                                "unit": "px"
+                              }
+                            },
+                            "block-end": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 12,
+                                "unit": "px"
+                              }
+                            },
+                            "inline-start": {
+                              "$$type": "size",
+                              "value": {
+                                "size": 24,
+                                "unit": "px"
+                              }
+                            }
+                          }
+                        },
+                        "border-radius": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 8,
+                            "unit": "px"
+                          }
+                        },
+                        "background": {
+                          "$$type": "background",
+                          "value": {
+                            "color": {
+                              "$$type": "color",
+                              "value": "#2452bf"
+                            }
+                          }
+                        }
+                      },
+                      "custom_css": null
+                    }
+                  ]
+                }
+              },
+              "version": "0.0"
+            }
+          ],
+          "isInner": false,
+          "styles": {
+            "e-fbc961a230e1f9a9-827a9e9": {
+              "id": "e-fbc961a230e1f9a9-827a9e9",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 100,
+                        "unit": "%"
+                      }
+                    },
+                    "min-width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "padding": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "display": {
+                      "$$type": "string",
+                      "value": "flex"
+                    },
+                    "flex-direction": {
+                      "$$type": "string",
+                      "value": "column"
+                    },
+                    "gap": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 12,
+                        "unit": "px"
+                      }
+                    },
+                    "flex": {
+                      "$$type": "flex",
+                      "value": {
+                        "flexGrow": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexShrink": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexBasis": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 0,
+                            "unit": "%"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "custom_css": null
+                },
+                {
+                  "meta": {
+                    "breakpoint": "mobile",
+                    "state": null
+                  },
+                  "props": {
+                    "width": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 100,
+                        "unit": "%"
+                      }
+                    },
+                    "flex": {
+                      "$$type": "flex",
+                      "value": {
+                        "flexGrow": {
+                          "$$type": "number",
+                          "value": 0
+                        },
+                        "flexShrink": {
+                          "$$type": "number",
+                          "value": 1
+                        },
+                        "flexBasis": {
+                          "$$type": "size",
+                          "value": {
+                            "size": "",
+                            "unit": "auto"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        }
+      ],
+      "isInner": false,
+      "styles": {
+        "e-e699db88f013504d-5d17d24": {
+          "id": "e-e699db88f013504d-5d17d24",
+          "type": "class",
+          "label": "preset",
+          "variants": [
+            {
+              "meta": {
+                "breakpoint": "desktop",
+                "state": null
+              },
+              "props": {
+                "width": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 100,
+                    "unit": "%"
+                  }
+                },
+                "padding": {
+                  "$$type": "dimensions",
+                  "value": {
+                    "block-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 20,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    },
+                    "block-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 20,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    }
+                  }
+                },
+                "display": {
+                  "$$type": "string",
+                  "value": "flex"
+                },
+                "flex-direction": {
+                  "$$type": "string",
+                  "value": "row"
+                },
+                "gap": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 24,
+                    "unit": "px"
+                  }
+                },
+                "align-items": {
+                  "$$type": "string",
+                  "value": "center"
+                }
+              },
+              "custom_css": null
+            },
+            {
+              "meta": {
+                "breakpoint": "mobile",
+                "state": null
+              },
+              "props": {
+                "flex-direction": {
+                  "$$type": "string",
+                  "value": "column"
+                }
+              },
+              "custom_css": null
+            }
+          ]
+        }
+      },
+      "version": "0.0"
+    },
+    {
+      "id": "b5a13138dab77a0c",
+      "elType": "e-flexbox",
+      "settings": {
+        "classes": {
+          "$$type": "classes",
+          "value": [
+            "e-b5a13138dab77a0c-b529900"
+          ]
+        },
+        "tag": {
+          "$$type": "string",
+          "value": "section"
+        }
+      },
+      "elements": [
+        {
+          "id": "5d8c0ab4f3844c26",
+          "elType": "widget",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-5d8c0ab4f3844c26-680578d"
+              ]
+            },
+            "tag": {
+              "$$type": "string",
+              "value": "h2"
+            },
+            "title": {
+              "$$type": "escaped-html",
+              "value": "准备询价"
+            }
+          },
+          "elements": [],
+          "widgetType": "e-heading",
+          "styles": {
+            "e-5d8c0ab4f3844c26-680578d": {
+              "id": "e-5d8c0ab4f3844c26-680578d",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "font-weight": {
+                      "$$type": "string",
+                      "value": "700"
+                    },
+                    "font-size": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 28,
+                        "unit": "px"
+                      }
+                    },
+                    "color": {
+                      "$$type": "color",
+                      "value": "#172641"
+                    },
+                    "line-height": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 1.2,
+                        "unit": "em"
+                      }
+                    },
+                    "margin": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "88ab9ad4d62b04d0",
+          "elType": "widget",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-88ab9ad4d62b04d0-b13a075"
+              ]
+            },
+            "paragraph": {
+              "$$type": "escaped-html",
+              "value": "请准备型号、数量和交付地区。若已有要求，也可补充介质、温度、压力和期望交期。"
+            }
+          },
+          "elements": [],
+          "widgetType": "e-paragraph",
+          "styles": {
+            "e-88ab9ad4d62b04d0-b13a075": {
+              "id": "e-88ab9ad4d62b04d0-b13a075",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "font-size": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    },
+                    "color": {
+                      "$$type": "color",
+                      "value": "#45556d"
+                    },
+                    "line-height": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 1.65,
+                        "unit": "em"
+                      }
+                    },
+                    "margin": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 0,
+                        "unit": "px"
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        },
+        {
+          "id": "76ba362d22f456ff",
+          "elType": "widget",
+          "settings": {
+            "classes": {
+              "$$type": "classes",
+              "value": [
+                "e-76ba362d22f456ff-6be84fb"
+              ]
+            },
+            "text": {
+              "$$type": "escaped-html",
+              "value": "联系销售（示例）"
+            },
+            "link": {
+              "$$type": "link",
+              "value": {
+                "destination": {
+                  "$$type": "url",
+                  "value": "mailto:sales@example.com"
+                },
+                "tag": {
+                  "$$type": "string",
+                  "value": "a"
+                }
+              }
+            }
+          },
+          "elements": [],
+          "widgetType": "e-button",
+          "styles": {
+            "e-76ba362d22f456ff-6be84fb": {
+              "id": "e-76ba362d22f456ff-6be84fb",
+              "type": "class",
+              "label": "preset",
+              "variants": [
+                {
+                  "meta": {
+                    "breakpoint": "desktop",
+                    "state": null
+                  },
+                  "props": {
+                    "font-weight": {
+                      "$$type": "string",
+                      "value": "600"
+                    },
+                    "color": {
+                      "$$type": "color",
+                      "value": "#ffffff"
+                    },
+                    "text-decoration": {
+                      "$$type": "string",
+                      "value": "none"
+                    },
+                    "padding": {
+                      "$$type": "dimensions",
+                      "value": {
+                        "block-start": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 12,
+                            "unit": "px"
+                          }
+                        },
+                        "inline-end": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 24,
+                            "unit": "px"
+                          }
+                        },
+                        "block-end": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 12,
+                            "unit": "px"
+                          }
+                        },
+                        "inline-start": {
+                          "$$type": "size",
+                          "value": {
+                            "size": 24,
+                            "unit": "px"
+                          }
+                        }
+                      }
+                    },
+                    "border-radius": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 8,
+                        "unit": "px"
+                      }
+                    },
+                    "background": {
+                      "$$type": "background",
+                      "value": {
+                        "color": {
+                          "$$type": "color",
+                          "value": "#2452bf"
+                        }
+                      }
+                    }
+                  },
+                  "custom_css": null
+                }
+              ]
+            }
+          },
+          "version": "0.0"
+        }
+      ],
+      "isInner": false,
+      "styles": {
+        "e-b5a13138dab77a0c-b529900": {
+          "id": "e-b5a13138dab77a0c-b529900",
+          "type": "class",
+          "label": "preset",
+          "variants": [
+            {
+              "meta": {
+                "breakpoint": "desktop",
+                "state": null
+              },
+              "props": {
+                "width": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 100,
+                    "unit": "%"
+                  }
+                },
+                "padding": {
+                  "$$type": "dimensions",
+                  "value": {
+                    "block-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 28,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    },
+                    "block-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 28,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 24,
+                        "unit": "px"
+                      }
+                    }
+                  }
+                },
+                "border-radius": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 16,
+                    "unit": "px"
+                  }
+                },
+                "background": {
+                  "$$type": "background",
+                  "value": {
+                    "color": {
+                      "$$type": "color",
+                      "value": "#eff4ff"
+                    }
+                  }
+                },
+                "display": {
+                  "$$type": "string",
+                  "value": "flex"
+                },
+                "flex-direction": {
+                  "$$type": "string",
+                  "value": "column"
+                },
+                "gap": {
+                  "$$type": "size",
+                  "value": {
+                    "size": 16,
+                    "unit": "px"
+                  }
+                }
+              },
+              "custom_css": null
+            },
+            {
+              "meta": {
+                "breakpoint": "mobile",
+                "state": null
+              },
+              "props": {
+                "padding": {
+                  "$$type": "dimensions",
+                  "value": {
+                    "block-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 20,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    },
+                    "block-end": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 20,
+                        "unit": "px"
+                      }
+                    },
+                    "inline-start": {
+                      "$$type": "size",
+                      "value": {
+                        "size": 16,
+                        "unit": "px"
+                      }
+                    }
+                  }
+                }
+              },
+              "custom_css": null
+            }
+          ]
+        }
+      },
+      "version": "0.0"
+    }
+  ]
+}

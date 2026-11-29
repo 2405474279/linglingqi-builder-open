@@ -7,6 +7,8 @@
 | 版本 | 用途 | 获取方式 |
 | --- | --- | --- |
 | **1.3.1 稳定版** | 后台在线更新、默认 V4、站内区块、原子 FAQ 和原子选项卡 | [下载 1.3.1 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.3.1/linglingqi-builder-open-v1.3.1.zip) |
+| **1.4.0 待发布** | 原子规格表、原子列表和三套产品详情预设 | [发布验收状态](docs/1.4.0发布验收.md) |
+| **1.4.0-rc.1 候选版** | V4 原子规格表、原子列表和三套产品详情预设 | [候选包验收](docs/1.4.0-rc.1验收.md) |
 | **1.3.0 历史稳定版** | 默认 V4、安全切换、站内区块、原子 FAQ 和原子选项卡 | [下载 1.3.0 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.3.0/linglingqi-builder-open-v1.3.0.zip) |
 | **1.1.0 历史稳定版** | 经典编辑器及「基础」「常规」组件 | [下载 1.1.0 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.1.0/linglingqi-builder-open-v1.1.0.zip) |
 | **1.3.0-rc.2 候选版** | 在独立测试站验证 V4 原子选项卡、键盘和站内复用 | [候选包校验与验收](docs/V4候选验收.md) |
@@ -20,6 +22,8 @@
 [1.3.1 发行说明](https://github.com/2405474279/linglingqi-builder-open/releases/tag/v1.3.1) · [升级验收与安装包校验](docs/升级说明.md#131-后台在线更新)
 
 ## 官网教程
+
+1.4.0 可用两列原子规格表和有序／无序列表制作产品详情。从「我的区块」插入产品详情、资质与能力或询价入口后，可直接编辑内容。 [精密泵示范](examples/b2b-precision-pump/README.md) · [1.4.0 发布验收](docs/1.4.0发布验收.md)
 
 从安装和制作第一个页面开始，跟着图文示例学习 V4 原子元素、经典组件和旧页面维护。[入门教程](https://bpvips.com/3262) · [官网组件教程全集](https://bpvips.com/collection/linglingqi-builder)
 

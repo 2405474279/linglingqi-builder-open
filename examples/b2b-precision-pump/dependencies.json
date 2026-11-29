@@ -1,0 +1,38 @@
+{
+  "plugin_version": "1.4.0",
+  "compatibility_baseline": "4.3.6",
+  "source_zip_sha256": "fce1e395da0697e66336c077e8033a239bfaee10c6fc905c224f617d2c3940d5",
+  "data_model": [
+    "e-button",
+    "e-flexbox",
+    "e-heading",
+    "e-image",
+    "e-list",
+    "e-list-item",
+    "e-list-item-content",
+    "e-list-item-marker",
+    "e-paragraph",
+    "e-specifications"
+  ],
+  "breakpoints": {
+    "desktop": "default",
+    "tablet_max_px": 1024,
+    "mobile_max_px": 767
+  },
+  "site_shared_class_ids": [],
+  "site_variable_ids": [],
+  "media": [
+    {
+      "plugin_asset": "assets/images/linglingqi-presets/precision-pump.jpg",
+      "placeholder": "https://example.invalid/linglingqi-builder-open/assets/images/linglingqi-presets/precision-pump.jpg"
+    },
+    {
+      "plugin_asset": "assets/images/linglingqi-presets/certificate-placeholder.jpg",
+      "placeholder": "https://example.invalid/linglingqi-builder-open/assets/images/linglingqi-presets/certificate-placeholder.jpg"
+    }
+  ],
+  "external_link_placeholders": [
+    "https://example.com/",
+    "mailto:sales@example.com"
+  ]
+}

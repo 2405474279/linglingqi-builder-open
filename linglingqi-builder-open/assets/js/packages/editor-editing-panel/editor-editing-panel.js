@@ -5962,8 +5962,9 @@ react = __toESM(react);
 //#endregion
 //#region packages/packages/core/editor-editing-panel/src/controls-registry/element-controls/list-items-control/list-actions.ts
 	var LIST_ITEM_ELEMENT_TYPE = "e-list-item";
+	var LIST_ITEM_CONTENT_ELEMENT_TYPE = "e-list-item-content";
 	var TRAILING_NUMBER = /(\d+)\s*$/;
-	var getItemTitle = (position) => `Item ${position}`;
+	var getItemTitle = (position) => (0, _wordpress_i18n.sprintf)((0, _wordpress_i18n.__)("项目 %d", "elementor"), position);
 	var getNextItemNumber = (existingTitles) => {
 		const taken = new Set(existingTitles.filter((title) => Boolean(title)));
 		let next = existingTitles.reduce((max, title) => {
@@ -6080,7 +6081,7 @@ react = __toESM(react);
 		return label?.trim() ? label : fallbackLabel;
 	};
 	var getDefaultListItemLabel = (index) => {
-		return `Item ${index + 1}`;
+		return getItemTitle(index + 1);
 	};
 	var ListItemsControl = ({ label }) => {
 		return /* @__PURE__ */ react.createElement(ListItemsControlContent, { label });
@@ -6122,9 +6123,10 @@ react = __toESM(react);
 			adornment: () => null,
 			itemSettings: {
 				getId: ({ item }) => item.id,
+				getDialogLabel: ({ index }) => (0, _wordpress_i18n.sprintf)((0, _wordpress_i18n.__)("列表项目设置，第 %d 项", "elementor"), index + 1),
 				initialValues: {
 					id: "",
-					title: "Item"
+					title: (0, _wordpress_i18n.__)("项目", "elementor")
 				},
 				Label: ItemLabel$1,
 				Content: ItemContent$1,
@@ -6149,11 +6151,50 @@ react = __toESM(react);
 		return /* @__PURE__ */ react.createElement(_elementor_ui.Stack, {
 			p: 2,
 			gap: 1.5
-		}, /* @__PURE__ */ react.createElement(ListItemLabelControl, {
+		}, /* @__PURE__ */ react.createElement(ListItemActions, { elementId: value.id }), /* @__PURE__ */ react.createElement(ListItemLabelControl, {
 			elementId: value.id,
 			fallbackLabel: value.title ?? ""
 		}));
 	}, "ItemContent");
+	var ListItemActions = ({ elementId }) => {
+		const { element } = useElement();
+		const itemIds = getListItemIds(element.id);
+		const index = itemIds.indexOf(elementId);
+		const listModel = (0, _elementor_editor_elements.getContainer)(element.id)?.model;
+		const item = listModel?.get("elements")?.find((child) => child.get("id") === elementId);
+		const content = item?.get("elements")?.find((child) => child.get("elType") === LIST_ITEM_CONTENT_ELEMENT_TYPE);
+		const paragraph = content?.get("elements")?.find((child) => child.get("widgetType") === "e-paragraph");
+		const targetId = paragraph?.get("id") ?? content?.get("id");
+		const move = (offset) => {
+			if (index < 0 || index + offset < 0 || index + offset >= itemIds.length) return;
+			moveItem({
+				toIndex: index + offset,
+				listContainerId: element.id,
+				movedElementId: elementId
+			});
+		};
+		return react.createElement(_elementor_ui.Stack, {
+			direction: "row",
+			gap: 1,
+			sx: { flexWrap: "wrap" }
+		}, react.createElement(_elementor_ui.Button, {
+			size: "small",
+			disabled: !targetId,
+			onClick: () => (0, _elementor_editor_elements.selectElement)(targetId)
+		}, (0, _wordpress_i18n.__)("编辑项目内容", "elementor")), react.createElement(_elementor_ui.Button, {
+			size: "small",
+			"aria-disabled": index <= 0,
+			onClick: () => move(-1)
+		}, (0, _wordpress_i18n.__)("上移", "elementor")), react.createElement(_elementor_ui.Button, {
+			size: "small",
+			"aria-disabled": index < 0 || index >= itemIds.length - 1,
+			onClick: () => move(1)
+		}, (0, _wordpress_i18n.__)("下移", "elementor")), react.createElement(_elementor_ui.Typography, {
+			role: "status",
+			variant: "caption",
+			sx: { width: "100%" }
+		}, (0, _wordpress_i18n.sprintf)((0, _wordpress_i18n.__)("当前位置：第 %1$d 项，共 %2$d 项", "elementor"), index + 1, itemIds.length)));
+	};
 	var ListItemRepeaterLabel = ({ elementId, fallbackLabel }) => {
 		const editorSettings = (0, _elementor_editor_elements.useElementEditorSettings)(elementId);
 		const label = getEffectiveListItemLabel(editorSettings?.title, fallbackLabel);

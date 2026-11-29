@@ -1,0 +1,41 @@
+.llq-specifications {
+	min-width: 0;
+}
+
+.llq-specifications .llq-specifications__table {
+	border-collapse: collapse;
+	color: inherit;
+	font: inherit;
+	margin: 0;
+	table-layout: fixed;
+	width: 100%;
+}
+
+.llq-specifications .llq-specifications__table caption,
+.llq-specifications .llq-specifications__table th,
+.llq-specifications .llq-specifications__table td {
+	color: inherit;
+	overflow-wrap: anywhere;
+	padding: 0.65em 0.8em;
+	text-align: start;
+	vertical-align: top;
+}
+
+.llq-specifications .llq-specifications__table caption,
+.llq-specifications .llq-specifications__table thead th,
+.llq-specifications .llq-specifications__group th {
+	font-weight: 700;
+}
+
+.llq-specifications .llq-specifications__table th,
+.llq-specifications .llq-specifications__table td {
+	border: 1px solid #c9cdd2;
+}
+
+.llq-specifications .llq-specifications__table thead th:first-child {
+	width: 42%;
+}
+
+.llq-specifications .llq-specifications__group th {
+	background: color-mix(in srgb, currentColor 7%, transparent);
+}

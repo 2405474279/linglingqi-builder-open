@@ -3,6 +3,7 @@ namespace Elementor\Modules\AtomicWidgets\Elements\Atomic_List\Atomic_List;
 
 use Elementor\Modules\AtomicWidgets\Controls\Section;
 use Elementor\Modules\AtomicWidgets\Controls\Types\Elements\List_Items_Control;
+use Elementor\Modules\AtomicWidgets\Controls\Types\Select_Control;
 use Elementor\Modules\AtomicWidgets\Controls\Types\Switch_Control;
 use Elementor\Modules\AtomicWidgets\Controls\Types\Text_Control;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_List\Atomic_List_Item\Atomic_List_Item;
@@ -55,7 +56,7 @@ class Atomic_List extends Atomic_Element_Base {
 	}
 
 	public static function get_computed_html_tag( array $settings ): string {
-		return 'ul';
+		return 'ol' === ( $settings['tag'] ?? '' ) ? 'ol' : 'ul';
 	}
 
 	protected static function define_props_schema(): array {
@@ -64,9 +65,10 @@ class Atomic_List extends Atomic_Element_Base {
 				->default( [] )
 				->description( 'CSS classes applied to the list container.' ),
 			'tag' => String_Prop_Type::make()
+				->enum( [ 'ul', 'ol' ] )
 				->default( 'ul' )
 				->meta( Overridable_Prop_Type::ignore() )
-				->description( 'The HTML tag for the list container. Currently hardcoded to ul (unordered list). Future phases may support ol (ordered list).' ),
+				->description( 'The HTML tag for an unordered or ordered list.' ),
 			'show_markers' => Boolean_Prop_Type::make()
 				->default( true )
 				->description( 'Controls marker visibility for all list items. When true, markers are shown; when false, markers are hidden but preserved (stashed) for restoration.' ),
@@ -82,6 +84,12 @@ class Atomic_List extends Atomic_Element_Base {
 				->set_label( __( 'Content', 'elementor' ) )
 				->set_id( 'content' )
 				->set_items( [
+					Select_Control::bind_to( 'tag' )
+						->set_label( __( '列表类型', 'elementor' ) )
+						->set_options( [
+							[ 'label' => __( '项目符号', 'elementor' ), 'value' => 'ul' ],
+							[ 'label' => __( '数字编号', 'elementor' ), 'value' => 'ol' ],
+						] ),
 					List_Items_Control::make()
 						->set_label( __( 'List Items', 'elementor' ) )
 						->set_meta( [
@@ -113,6 +121,19 @@ class Atomic_List extends Atomic_Element_Base {
 		];
 	}
 
+	public static function register_styles(): void {
+		wp_register_style(
+			'linglingqi-atomic-list',
+			ELEMENTOR_ASSETS_URL . 'css/linglingqi-atomic-list.css',
+			[],
+			ELEMENTOR_VERSION
+		);
+	}
+
+	public function get_style_depends(): array {
+		return [ 'linglingqi-atomic-list' ];
+	}
+
 	protected function define_default_children() {
 		return [
 			Atomic_List_Item::generate()
@@ -121,7 +142,7 @@ class Atomic_List extends Atomic_Element_Base {
 				] )
 				->hydrate_default_children( true )
 				->editor_settings( [
-					'title' => esc_html__( 'Item 1', 'elementor' ),
+					'title' => esc_html__( '项目 1', 'elementor' ),
 					'initial_position' => 1,
 				] )
 				->build(),
@@ -150,6 +171,7 @@ class Atomic_List extends Atomic_Element_Base {
 		}
 
 		$lines = [];
+		$ordered = 'ol' === static::get_computed_html_tag( $this->get_atomic_settings() );
 
 		foreach ( $children as $child ) {
 			if ( $child::get_element_type() !== Atomic_List_Item::get_element_type() ) {
@@ -180,7 +202,8 @@ class Atomic_List extends Atomic_Element_Base {
 				continue;
 			}
 
-			$lines[] = '- ' . trim( $content_text );
+			$prefix = $ordered ? ( count( $lines ) + 1 ) . '. ' : '- ';
+			$lines[] = $prefix . trim( $content_text );
 		}
 
 		if ( empty( $lines ) ) {

@@ -28,6 +28,7 @@ use Elementor\Modules\AtomicWidgets\Elements\Atomic_Button\Atomic_Button;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Divider\Atomic_Divider;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Svg\Atomic_Svg;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Accordion\Atomic_Accordion;
+use Elementor\Modules\AtomicWidgets\Elements\Atomic_Specifications\Atomic_Specifications;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Accordion\Atomic_Accordion_Item\Atomic_Accordion_Item;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Accordion\Atomic_Accordion_Item_Content\Atomic_Accordion_Item_Content;
 use Elementor\Modules\AtomicWidgets\Elements\Atomic_Accordion\Atomic_Accordion_Item_Header\Atomic_Accordion_Item_Header;
@@ -172,7 +173,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class Module extends BaseModule {
 	const EXPERIMENT_NAME = 'e_atomic_elements';
-	const EXPERIMENT_LIST = 'e_list';
 	const EXPERIMENT_ICON_BUTTON = 'e_icon_button';
 	const EXPERIMENT_ACCORDION = 'e_accordion';
 	const EXPERIMENT_ICON_LIBRARY = 'e_svg_library';
@@ -202,7 +202,6 @@ class Module extends BaseModule {
 			return;
 		}
 
-		$this->register_list_experiment();
 		$this->register_icon_button_experiment();
 		$this->register_accordion_experiment();
 		$this->register_icon_library_experiment();
@@ -220,6 +219,12 @@ class Module extends BaseModule {
 		add_action( 'elementor/editor/after_enqueue_scripts', fn () => $this->enqueue_scripts() );
 		add_action( 'elementor/editor/after_enqueue_styles', fn () => $this->enqueue_legacy_placeholder_styles() );
 		add_action( 'elementor/preview/enqueue_styles', fn () => $this->enqueue_legacy_placeholder_styles() );
+		add_action( 'elementor/frontend/before_register_styles', [ Atomic_List::class, 'register_styles' ] );
+		add_action( 'elementor/frontend/before_register_styles', [ Atomic_Specifications::class, 'register_frontend_styles' ] );
+		add_action( 'elementor/preview/enqueue_styles', static function () {
+			wp_enqueue_style( 'linglingqi-atomic-list' );
+			wp_enqueue_style( 'linglingqi-atomic-specifications' );
+		} );
 		add_action( 'elementor/frontend/before_register_scripts', fn () => $this->register_frontend_scripts() );
 		add_action( 'elementor/frontend/after_enqueue_styles', fn () => $this->add_inline_styles() );
 
@@ -244,21 +249,6 @@ class Module extends BaseModule {
 			'release_status' => Experiments_Manager::RELEASE_STATUS_BETA,
 			'mutable' => false,
 		];
-	}
-
-	/**
-	 * Dev-only gate that keeps the V4 List element off trunk while it is built across
-	 * several pull requests. Remove it once the element passes QA.
-	 */
-	private function register_list_experiment() {
-		Plugin::$instance->experiments->add_feature( [
-			'name' => self::EXPERIMENT_LIST,
-			'title' => esc_html__( 'List', 'elementor' ),
-			'description' => esc_html__( 'Enable the V4 List element.', 'elementor' ),
-			'hidden' => true,
-			'default' => Experiments_Manager::STATE_INACTIVE,
-			'release_status' => Experiments_Manager::RELEASE_STATUS_DEV,
-		] );
 	}
 
 	/**
@@ -391,13 +381,10 @@ class Module extends BaseModule {
 		$widgets_manager->register( new Atomic_Youtube() );
 		$widgets_manager->register( new Atomic_Divider() );
 		$widgets_manager->register( new Atomic_Self_Hosted_Video() );
+		$widgets_manager->register( new Atomic_Specifications() );
 	}
 
 	private function register_list_element( Elements_Manager $elements_manager ) {
-		if ( ! Plugin::$instance->experiments->is_feature_active( self::EXPERIMENT_LIST ) ) {
-			return $this;
-		}
-
 		$elements_manager->register_element_type( new Atomic_List() );
 		$elements_manager->register_element_type( new Atomic_List_Item() );
 		$elements_manager->register_element_type( new Atomic_List_Item_Marker() );
@@ -613,6 +600,7 @@ class Module extends BaseModule {
 		);
 
 		wp_set_script_translations( 'elementor-atomic-widgets-editor', 'elementor' );
+		Atomic_Specifications::enqueue_editor_assets();
 	}
 
 	private function render_panel_category_chip() {

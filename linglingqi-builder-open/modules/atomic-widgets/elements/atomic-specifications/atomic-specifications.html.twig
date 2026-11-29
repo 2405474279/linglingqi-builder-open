@@ -1,0 +1,31 @@
+{% import 'elementor/macros' as m %}
+<div class="{{ settings.classes | default([]) | merge(['llq-specifications', m.default_tag_class('div')]) | join(' ') }}" data-interaction-id="{{ interaction_id }}"
+	{{- m.render_custom_attributes(settings) }}>
+	<table class="llq-specifications__table">
+		{% if settings.caption is not empty %}
+			<caption>{{ settings.caption }}</caption>
+		{% endif %}
+		<thead>
+			<tr>
+				<th scope="col">{{ settings['parameter-heading'] }}</th>
+				<th scope="col">{{ settings['value-heading'] }}</th>
+			</tr>
+		</thead>
+		{% for row in settings.rows | default([]) %}
+			{% if loop.first or row.group is not empty %}
+				{% if not loop.first %}</tbody>{% endif %}
+				<tbody>
+				{% if row.group is not empty %}
+					<tr class="llq-specifications__group">
+						<th scope="rowgroup" colspan="2">{{ row.group }}</th>
+					</tr>
+				{% endif %}
+			{% endif %}
+			<tr>
+				<th scope="row">{{ row.parameter }}</th>
+				<td>{{ row.value }}</td>
+			</tr>
+			{% if loop.last %}</tbody>{% endif %}
+		{% endfor %}
+	</table>
+</div>

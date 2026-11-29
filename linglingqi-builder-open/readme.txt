@@ -2,7 +2,7 @@
 Tags: builder, drag-and-drop, editor, layout
 Requires at least: 6.8
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.4.0
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -19,6 +19,13 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 3. 添加组件并预览，保存草稿或发布。
 
 == Changelog ==
+
+= 1.4.0 =
+* 正式提供 V4 原子规格表、原子列表及产品详情、资质与能力、询价入口三套本地预设。
+* 为原子列表条目弹层提供对话框名称、键盘焦点管理和条目排序提示。
+
+= 1.4.0-rc.1 =
+* 新增 V4 原子规格表和原子列表，提供产品详情、资质与能力、询价入口三套本地预设。
 
 = 1.3.1 =
 * 接入 WordPress 原生插件更新，检查凌凌漆开源版的 GitHub 正式 Release。旧版需先上传一次 1.3.1 安装包。
