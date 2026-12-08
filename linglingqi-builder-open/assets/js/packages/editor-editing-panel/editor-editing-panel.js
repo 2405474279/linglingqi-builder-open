@@ -6160,6 +6160,14 @@ react = __toESM(react);
 		const { element } = useElement();
 		const itemIds = getListItemIds(element.id);
 		const index = itemIds.indexOf(elementId);
+		const positionRef = (0, react.useRef)(null);
+		const pendingPosition = (0, react.useRef)(null);
+		const position = (0, _wordpress_i18n.sprintf)((0, _wordpress_i18n.__)("当前位置：第 %1$d 项，共 %2$d 项", "elementor"), index + 1, itemIds.length);
+		(0, react.useLayoutEffect)(() => {
+			if (null === pendingPosition.current || pendingPosition.current !== index) return;
+			pendingPosition.current = null;
+			positionRef.current?.focus();
+		}, [index]);
 		const listModel = (0, _elementor_editor_elements.getContainer)(element.id)?.model;
 		const item = listModel?.get("elements")?.find((child) => child.get("id") === elementId);
 		const content = item?.get("elements")?.find((child) => child.get("elType") === LIST_ITEM_CONTENT_ELEMENT_TYPE);
@@ -6167,6 +6175,7 @@ react = __toESM(react);
 		const targetId = paragraph?.get("id") ?? content?.get("id");
 		const move = (offset) => {
 			if (index < 0 || index + offset < 0 || index + offset >= itemIds.length) return;
+			pendingPosition.current = index + offset;
 			moveItem({
 				toIndex: index + offset,
 				listContainerId: element.id,
@@ -6190,10 +6199,14 @@ react = __toESM(react);
 			"aria-disabled": index < 0 || index >= itemIds.length - 1,
 			onClick: () => move(1)
 		}, (0, _wordpress_i18n.__)("下移", "elementor")), react.createElement(_elementor_ui.Typography, {
-			role: "status",
+			component: "div",
+			role: "group",
+			"aria-label": position,
+			tabIndex: -1,
+			ref: positionRef,
 			variant: "caption",
 			sx: { width: "100%" }
-		}, (0, _wordpress_i18n.sprintf)((0, _wordpress_i18n.__)("当前位置：第 %1$d 项，共 %2$d 项", "elementor"), index + 1, itemIds.length)));
+		}, position));
 	};
 	var ListItemRepeaterLabel = ({ elementId, fallbackLabel }) => {
 		const editorSettings = (0, _elementor_editor_elements.useElementEditorSettings)(elementId);

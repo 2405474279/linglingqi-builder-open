@@ -6,8 +6,8 @@
 
 | 版本 | 用途 | 获取方式 |
 | --- | --- | --- |
-| **1.3.1 稳定版** | 后台在线更新、默认 V4、站内区块、原子 FAQ 和原子选项卡 | [下载 1.3.1 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.3.1/linglingqi-builder-open-v1.3.1.zip) |
-| **1.4.0 待发布** | 原子规格表、原子列表和三套产品详情预设 | [发布验收状态](docs/1.4.0发布验收.md) |
+| **1.4.0 稳定版** | 原子规格表、原子列表和三套产品详情预设 | [下载 1.4.0 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.4.0/linglingqi-builder-open-v1.4.0.zip) |
+| **1.3.1 历史稳定版** | 后台在线更新、默认 V4、站内区块、原子 FAQ 和原子选项卡 | [下载 1.3.1 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.3.1/linglingqi-builder-open-v1.3.1.zip) |
 | **1.4.0-rc.1 候选版** | V4 原子规格表、原子列表和三套产品详情预设 | [候选包验收](docs/1.4.0-rc.1验收.md) |
 | **1.3.0 历史稳定版** | 默认 V4、安全切换、站内区块、原子 FAQ 和原子选项卡 | [下载 1.3.0 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.3.0/linglingqi-builder-open-v1.3.0.zip) |
 | **1.1.0 历史稳定版** | 经典编辑器及「基础」「常规」组件 | [下载 1.1.0 安装 ZIP](https://github.com/2405474279/linglingqi-builder-open/releases/download/v1.1.0/linglingqi-builder-open-v1.1.0.zip) |

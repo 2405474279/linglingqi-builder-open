@@ -1,7 +1,7 @@
 {
   "plugin_version": "1.4.0",
   "compatibility_baseline": "4.3.6",
-  "source_zip_sha256": "fce1e395da0697e66336c077e8033a239bfaee10c6fc905c224f617d2c3940d5",
+  "source_zip_sha256": "9171f38d8f05cf8c4f575c0e8db8830dc51a2c379da48fc1d2416984bafb22cb",
   "data_model": [
     "e-button",
     "e-flexbox",

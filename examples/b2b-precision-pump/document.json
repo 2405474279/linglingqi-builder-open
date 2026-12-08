@@ -7,13 +7,13 @@
   },
   "content": [
     {
-      "id": "3a8905e6f1f98da8",
+      "id": "80e9cd2c615a8e51",
       "elType": "e-flexbox",
       "settings": {
         "classes": {
           "$$type": "classes",
           "value": [
-            "e-3a8905e6f1f98da8-6dcfebb"
+            "e-80e9cd2c615a8e51-c77a370"
           ]
         },
         "tag": {
@@ -23,13 +23,13 @@
       },
       "elements": [
         {
-          "id": "a9e361cd688b345a",
+          "id": "625e0e554d71d684",
           "elType": "e-flexbox",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-a9e361cd688b345a-2162d23"
+                "e-625e0e554d71d684-67b1c41"
               ]
             },
             "tag": {
@@ -39,13 +39,13 @@
           },
           "elements": [
             {
-              "id": "76db23b4caea4871",
+              "id": "bf48615be0240a62",
               "elType": "e-flexbox",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-76db23b4caea4871-68cf042"
+                    "e-bf48615be0240a62-a815bc9"
                   ]
                 },
                 "tag": {
@@ -55,13 +55,13 @@
               },
               "elements": [
                 {
-                  "id": "8338cfde69134e64",
+                  "id": "c6cc2e9f472403d6",
                   "elType": "widget",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-8338cfde69134e64-593264c"
+                        "e-c6cc2e9f472403d6-baa4ebe"
                       ]
                     },
                     "image": {
@@ -90,8 +90,8 @@
                   "elements": [],
                   "widgetType": "e-image",
                   "styles": {
-                    "e-8338cfde69134e64-593264c": {
-                      "id": "e-8338cfde69134e64-593264c",
+                    "e-c6cc2e9f472403d6-baa4ebe": {
+                      "id": "e-c6cc2e9f472403d6-baa4ebe",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -134,8 +134,8 @@
               ],
               "isInner": false,
               "styles": {
-                "e-76db23b4caea4871-68cf042": {
-                  "id": "e-76db23b4caea4871-68cf042",
+                "e-bf48615be0240a62-a815bc9": {
+                  "id": "e-bf48615be0240a62-a815bc9",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -239,13 +239,13 @@
               "version": "0.0"
             },
             {
-              "id": "7c5b971b8f28e2d7",
+              "id": "f86bcc86a79589a0",
               "elType": "e-flexbox",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-7c5b971b8f28e2d7-ab7c7a2"
+                    "e-f86bcc86a79589a0-e6a960d"
                   ]
                 },
                 "tag": {
@@ -255,13 +255,13 @@
               },
               "elements": [
                 {
-                  "id": "8778aa664e889596",
+                  "id": "17780caa0ae69815",
                   "elType": "widget",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-8778aa664e889596-d794f8a"
+                        "e-17780caa0ae69815-ff1e1fe"
                       ]
                     },
                     "tag": {
@@ -276,8 +276,8 @@
                   "elements": [],
                   "widgetType": "e-heading",
                   "styles": {
-                    "e-8778aa664e889596-d794f8a": {
-                      "id": "e-8778aa664e889596-d794f8a",
+                    "e-17780caa0ae69815-ff1e1fe": {
+                      "id": "e-17780caa0ae69815-ff1e1fe",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -325,13 +325,13 @@
                   "version": "0.0"
                 },
                 {
-                  "id": "d70e0ea2bde5816d",
+                  "id": "631e8814d274ae8c",
                   "elType": "widget",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-d70e0ea2bde5816d-30d372a"
+                        "e-631e8814d274ae8c-254de9a"
                       ]
                     },
                     "paragraph": {
@@ -342,8 +342,8 @@
                   "elements": [],
                   "widgetType": "e-paragraph",
                   "styles": {
-                    "e-d70e0ea2bde5816d-30d372a": {
-                      "id": "e-d70e0ea2bde5816d-30d372a",
+                    "e-631e8814d274ae8c-254de9a": {
+                      "id": "e-631e8814d274ae8c-254de9a",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -387,13 +387,13 @@
                   "version": "0.0"
                 },
                 {
-                  "id": "20ac43179d8c1782",
+                  "id": "f03b19fc09f68bc0",
                   "elType": "widget",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-20ac43179d8c1782-8acbbde"
+                        "e-f03b19fc09f68bc0-7f95c7c"
                       ]
                     },
                     "text": {
@@ -417,8 +417,8 @@
                   "elements": [],
                   "widgetType": "e-button",
                   "styles": {
-                    "e-20ac43179d8c1782-8acbbde": {
-                      "id": "e-20ac43179d8c1782-8acbbde",
+                    "e-f03b19fc09f68bc0-7f95c7c": {
+                      "id": "e-f03b19fc09f68bc0-7f95c7c",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -500,8 +500,8 @@
               ],
               "isInner": false,
               "styles": {
-                "e-7c5b971b8f28e2d7-ab7c7a2": {
-                  "id": "e-7c5b971b8f28e2d7-ab7c7a2",
+                "e-f86bcc86a79589a0-e6a960d": {
+                  "id": "e-f86bcc86a79589a0-e6a960d",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -614,8 +614,8 @@
           ],
           "isInner": false,
           "styles": {
-            "e-a9e361cd688b345a-2162d23": {
-              "id": "e-a9e361cd688b345a-2162d23",
+            "e-625e0e554d71d684-67b1c41": {
+              "id": "e-625e0e554d71d684-67b1c41",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -673,13 +673,13 @@
           "version": "0.0"
         },
         {
-          "id": "c5d1740dd8b6a7b5",
+          "id": "b809f047495bb9b9",
           "elType": "widget",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-c5d1740dd8b6a7b5-0e633a9"
+                "e-b809f047495bb9b9-7eb9e03"
               ]
             },
             "caption": {
@@ -771,8 +771,8 @@
           "elements": [],
           "widgetType": "e-specifications",
           "styles": {
-            "e-c5d1740dd8b6a7b5-0e633a9": {
-              "id": "e-c5d1740dd8b6a7b5-0e633a9",
+            "e-b809f047495bb9b9-7eb9e03": {
+              "id": "e-b809f047495bb9b9-7eb9e03",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -798,13 +798,13 @@
           "version": "0.0"
         },
         {
-          "id": "ad9c181dcd4dc1b2",
+          "id": "e72229d02f1cee59",
           "elType": "widget",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-ad9c181dcd4dc1b2-b21acca"
+                "e-e72229d02f1cee59-830429d"
               ]
             },
             "tag": {
@@ -819,8 +819,8 @@
           "elements": [],
           "widgetType": "e-heading",
           "styles": {
-            "e-ad9c181dcd4dc1b2-b21acca": {
-              "id": "e-ad9c181dcd4dc1b2-b21acca",
+            "e-e72229d02f1cee59-830429d": {
+              "id": "e-e72229d02f1cee59-830429d",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -868,13 +868,13 @@
           "version": "0.0"
         },
         {
-          "id": "9a0f4e9d3ba750c8",
+          "id": "5537ce1a9b7e09ba",
           "elType": "e-list",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-9a0f4e9d3ba750c8-d03a2fc"
+                "e-5537ce1a9b7e09ba-0a16be2"
               ]
             },
             "tag": {
@@ -888,13 +888,13 @@
           },
           "elements": [
             {
-              "id": "9111adca91c13a8e",
+              "id": "825dea96e408b7f4",
               "elType": "e-list-item",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-9111adca91c13a8e-f0383cf"
+                    "e-825dea96e408b7f4-fcf38cd"
                   ]
                 },
                 "show_markers": {
@@ -904,7 +904,7 @@
               },
               "elements": [
                 {
-                  "id": "261aa43",
+                  "id": "53a307d",
                   "elType": "e-list-item-marker",
                   "elements": [],
                   "isInner": false,
@@ -912,25 +912,25 @@
                   "version": "0.0"
                 },
                 {
-                  "id": "2f1d9093099374b1",
+                  "id": "283e3e04432dd06d",
                   "elType": "e-list-item-content",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-2f1d9093099374b1-69aebd7"
+                        "e-283e3e04432dd06d-1aee0f0"
                       ]
                     }
                   },
                   "elements": [
                     {
-                      "id": "cfc1b379b2e53498",
+                      "id": "3d358c7d7ee8a656",
                       "elType": "widget",
                       "settings": {
                         "classes": {
                           "$$type": "classes",
                           "value": [
-                            "e-cfc1b379b2e53498-5b6b75c"
+                            "e-3d358c7d7ee8a656-6802c7a"
                           ]
                         },
                         "paragraph": {
@@ -941,8 +941,8 @@
                       "elements": [],
                       "widgetType": "e-paragraph",
                       "styles": {
-                        "e-cfc1b379b2e53498-5b6b75c": {
-                          "id": "e-cfc1b379b2e53498-5b6b75c",
+                        "e-3d358c7d7ee8a656-6802c7a": {
+                          "id": "e-3d358c7d7ee8a656-6802c7a",
                           "type": "class",
                           "label": "preset",
                           "variants": [
@@ -989,8 +989,8 @@
                   "isInner": false,
                   "isLocked": true,
                   "styles": {
-                    "e-2f1d9093099374b1-69aebd7": {
-                      "id": "e-2f1d9093099374b1-69aebd7",
+                    "e-283e3e04432dd06d-1aee0f0": {
+                      "id": "e-283e3e04432dd06d-1aee0f0",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -1011,8 +1011,8 @@
               "isInner": false,
               "isLocked": true,
               "styles": {
-                "e-9111adca91c13a8e-f0383cf": {
-                  "id": "e-9111adca91c13a8e-f0383cf",
+                "e-825dea96e408b7f4-fcf38cd": {
+                  "id": "e-825dea96e408b7f4-fcf38cd",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1030,13 +1030,13 @@
               "version": "0.0"
             },
             {
-              "id": "b300faa668b22ef1",
+              "id": "ac4143aa2493bdc5",
               "elType": "e-list-item",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-b300faa668b22ef1-a64bc86"
+                    "e-ac4143aa2493bdc5-dcd16ad"
                   ]
                 },
                 "show_markers": {
@@ -1046,7 +1046,7 @@
               },
               "elements": [
                 {
-                  "id": "913c2c4",
+                  "id": "59af2bc",
                   "elType": "e-list-item-marker",
                   "elements": [],
                   "isInner": false,
@@ -1054,25 +1054,25 @@
                   "version": "0.0"
                 },
                 {
-                  "id": "5dff1bb80a1f2945",
+                  "id": "e9f48da77f6209e2",
                   "elType": "e-list-item-content",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-5dff1bb80a1f2945-cbff5c8"
+                        "e-e9f48da77f6209e2-f3132e6"
                       ]
                     }
                   },
                   "elements": [
                     {
-                      "id": "a6df19c2726eda1a",
+                      "id": "e5cee380977ea09f",
                       "elType": "widget",
                       "settings": {
                         "classes": {
                           "$$type": "classes",
                           "value": [
-                            "e-a6df19c2726eda1a-4b24ea6"
+                            "e-e5cee380977ea09f-8bf87eb"
                           ]
                         },
                         "paragraph": {
@@ -1083,8 +1083,8 @@
                       "elements": [],
                       "widgetType": "e-paragraph",
                       "styles": {
-                        "e-a6df19c2726eda1a-4b24ea6": {
-                          "id": "e-a6df19c2726eda1a-4b24ea6",
+                        "e-e5cee380977ea09f-8bf87eb": {
+                          "id": "e-e5cee380977ea09f-8bf87eb",
                           "type": "class",
                           "label": "preset",
                           "variants": [
@@ -1131,8 +1131,8 @@
                   "isInner": false,
                   "isLocked": true,
                   "styles": {
-                    "e-5dff1bb80a1f2945-cbff5c8": {
-                      "id": "e-5dff1bb80a1f2945-cbff5c8",
+                    "e-e9f48da77f6209e2-f3132e6": {
+                      "id": "e-e9f48da77f6209e2-f3132e6",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -1153,8 +1153,8 @@
               "isInner": false,
               "isLocked": true,
               "styles": {
-                "e-b300faa668b22ef1-a64bc86": {
-                  "id": "e-b300faa668b22ef1-a64bc86",
+                "e-ac4143aa2493bdc5-dcd16ad": {
+                  "id": "e-ac4143aa2493bdc5-dcd16ad",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1172,13 +1172,13 @@
               "version": "0.0"
             },
             {
-              "id": "1c701c4c3e1fad62",
+              "id": "ce0776a3d3f96ea3",
               "elType": "e-list-item",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-1c701c4c3e1fad62-2b3d8df"
+                    "e-ce0776a3d3f96ea3-b35f0e6"
                   ]
                 },
                 "show_markers": {
@@ -1188,7 +1188,7 @@
               },
               "elements": [
                 {
-                  "id": "8cba217",
+                  "id": "d7ed4d2",
                   "elType": "e-list-item-marker",
                   "elements": [],
                   "isInner": false,
@@ -1196,25 +1196,25 @@
                   "version": "0.0"
                 },
                 {
-                  "id": "92d0593292e0199d",
+                  "id": "9c991df253e8968b",
                   "elType": "e-list-item-content",
                   "settings": {
                     "classes": {
                       "$$type": "classes",
                       "value": [
-                        "e-92d0593292e0199d-d112510"
+                        "e-9c991df253e8968b-44e4f5f"
                       ]
                     }
                   },
                   "elements": [
                     {
-                      "id": "219e0eeb21115d4c",
+                      "id": "81238a1715db8610",
                       "elType": "widget",
                       "settings": {
                         "classes": {
                           "$$type": "classes",
                           "value": [
-                            "e-219e0eeb21115d4c-077819d"
+                            "e-81238a1715db8610-1982307"
                           ]
                         },
                         "paragraph": {
@@ -1225,8 +1225,8 @@
                       "elements": [],
                       "widgetType": "e-paragraph",
                       "styles": {
-                        "e-219e0eeb21115d4c-077819d": {
-                          "id": "e-219e0eeb21115d4c-077819d",
+                        "e-81238a1715db8610-1982307": {
+                          "id": "e-81238a1715db8610-1982307",
                           "type": "class",
                           "label": "preset",
                           "variants": [
@@ -1273,8 +1273,8 @@
                   "isInner": false,
                   "isLocked": true,
                   "styles": {
-                    "e-92d0593292e0199d-d112510": {
-                      "id": "e-92d0593292e0199d-d112510",
+                    "e-9c991df253e8968b-44e4f5f": {
+                      "id": "e-9c991df253e8968b-44e4f5f",
                       "type": "class",
                       "label": "preset",
                       "variants": [
@@ -1295,8 +1295,8 @@
               "isInner": false,
               "isLocked": true,
               "styles": {
-                "e-1c701c4c3e1fad62-2b3d8df": {
-                  "id": "e-1c701c4c3e1fad62-2b3d8df",
+                "e-ce0776a3d3f96ea3-b35f0e6": {
+                  "id": "e-ce0776a3d3f96ea3-b35f0e6",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1316,8 +1316,8 @@
           ],
           "isInner": false,
           "styles": {
-            "e-9a0f4e9d3ba750c8-d03a2fc": {
-              "id": "e-9a0f4e9d3ba750c8-d03a2fc",
+            "e-5537ce1a9b7e09ba-0a16be2": {
+              "id": "e-5537ce1a9b7e09ba-0a16be2",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -1378,8 +1378,8 @@
       ],
       "isInner": false,
       "styles": {
-        "e-3a8905e6f1f98da8-6dcfebb": {
-          "id": "e-3a8905e6f1f98da8-6dcfebb",
+        "e-80e9cd2c615a8e51-c77a370": {
+          "id": "e-80e9cd2c615a8e51-c77a370",
           "type": "class",
           "label": "preset",
           "variants": [
@@ -1502,13 +1502,13 @@
       "version": "0.0"
     },
     {
-      "id": "e699db88f013504d",
+      "id": "6ce99e190af2a277",
       "elType": "e-flexbox",
       "settings": {
         "classes": {
           "$$type": "classes",
           "value": [
-            "e-e699db88f013504d-5d17d24"
+            "e-6ce99e190af2a277-e5b45db"
           ]
         },
         "tag": {
@@ -1518,13 +1518,13 @@
       },
       "elements": [
         {
-          "id": "c501425ecf19a243",
+          "id": "5e66b3b3d03204ad",
           "elType": "e-flexbox",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-c501425ecf19a243-522a85e"
+                "e-5e66b3b3d03204ad-70916e8"
               ]
             },
             "tag": {
@@ -1534,13 +1534,13 @@
           },
           "elements": [
             {
-              "id": "d91bf67529135c79",
+              "id": "18e3ba6959ce38c1",
               "elType": "widget",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-d91bf67529135c79-dc4a642"
+                    "e-18e3ba6959ce38c1-8f95e7a"
                   ]
                 },
                 "image": {
@@ -1569,8 +1569,8 @@
               "elements": [],
               "widgetType": "e-image",
               "styles": {
-                "e-d91bf67529135c79-dc4a642": {
-                  "id": "e-d91bf67529135c79-dc4a642",
+                "e-18e3ba6959ce38c1-8f95e7a": {
+                  "id": "e-18e3ba6959ce38c1-8f95e7a",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1613,8 +1613,8 @@
           ],
           "isInner": false,
           "styles": {
-            "e-c501425ecf19a243-522a85e": {
-              "id": "e-c501425ecf19a243-522a85e",
+            "e-5e66b3b3d03204ad-70916e8": {
+              "id": "e-5e66b3b3d03204ad-70916e8",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -1718,13 +1718,13 @@
           "version": "0.0"
         },
         {
-          "id": "fbc961a230e1f9a9",
+          "id": "550b9431f7c323ca",
           "elType": "e-flexbox",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-fbc961a230e1f9a9-827a9e9"
+                "e-550b9431f7c323ca-0b08d7d"
               ]
             },
             "tag": {
@@ -1734,13 +1734,13 @@
           },
           "elements": [
             {
-              "id": "a09b816202a54844",
+              "id": "86370f83e74f8ef7",
               "elType": "widget",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-a09b816202a54844-6450d7c"
+                    "e-86370f83e74f8ef7-769c691"
                   ]
                 },
                 "tag": {
@@ -1755,8 +1755,8 @@
               "elements": [],
               "widgetType": "e-heading",
               "styles": {
-                "e-a09b816202a54844-6450d7c": {
-                  "id": "e-a09b816202a54844-6450d7c",
+                "e-86370f83e74f8ef7-769c691": {
+                  "id": "e-86370f83e74f8ef7-769c691",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1804,13 +1804,13 @@
               "version": "0.0"
             },
             {
-              "id": "017898f0f759d219",
+              "id": "2b4e1cf1deaddb50",
               "elType": "widget",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-017898f0f759d219-20b2e64"
+                    "e-2b4e1cf1deaddb50-e316296"
                   ]
                 },
                 "paragraph": {
@@ -1821,8 +1821,8 @@
               "elements": [],
               "widgetType": "e-paragraph",
               "styles": {
-                "e-017898f0f759d219-20b2e64": {
-                  "id": "e-017898f0f759d219-20b2e64",
+                "e-2b4e1cf1deaddb50-e316296": {
+                  "id": "e-2b4e1cf1deaddb50-e316296",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1866,13 +1866,13 @@
               "version": "0.0"
             },
             {
-              "id": "d031704ae9f3ab28",
+              "id": "5e9f4093a388c0aa",
               "elType": "widget",
               "settings": {
                 "classes": {
                   "$$type": "classes",
                   "value": [
-                    "e-d031704ae9f3ab28-3366a59"
+                    "e-5e9f4093a388c0aa-aa9d23a"
                   ]
                 },
                 "text": {
@@ -1896,8 +1896,8 @@
               "elements": [],
               "widgetType": "e-button",
               "styles": {
-                "e-d031704ae9f3ab28-3366a59": {
-                  "id": "e-d031704ae9f3ab28-3366a59",
+                "e-5e9f4093a388c0aa-aa9d23a": {
+                  "id": "e-5e9f4093a388c0aa-aa9d23a",
                   "type": "class",
                   "label": "preset",
                   "variants": [
@@ -1979,8 +1979,8 @@
           ],
           "isInner": false,
           "styles": {
-            "e-fbc961a230e1f9a9-827a9e9": {
-              "id": "e-fbc961a230e1f9a9-827a9e9",
+            "e-550b9431f7c323ca-0b08d7d": {
+              "id": "e-550b9431f7c323ca-0b08d7d",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -2093,8 +2093,8 @@
       ],
       "isInner": false,
       "styles": {
-        "e-e699db88f013504d-5d17d24": {
-          "id": "e-e699db88f013504d-5d17d24",
+        "e-6ce99e190af2a277-e5b45db": {
+          "id": "e-6ce99e190af2a277-e5b45db",
           "type": "class",
           "label": "preset",
           "variants": [
@@ -2185,13 +2185,13 @@
       "version": "0.0"
     },
     {
-      "id": "b5a13138dab77a0c",
+      "id": "60a97615b279b5cf",
       "elType": "e-flexbox",
       "settings": {
         "classes": {
           "$$type": "classes",
           "value": [
-            "e-b5a13138dab77a0c-b529900"
+            "e-60a97615b279b5cf-025073e"
           ]
         },
         "tag": {
@@ -2201,13 +2201,13 @@
       },
       "elements": [
         {
-          "id": "5d8c0ab4f3844c26",
+          "id": "1c75f9c71d3712fb",
           "elType": "widget",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-5d8c0ab4f3844c26-680578d"
+                "e-1c75f9c71d3712fb-06a2145"
               ]
             },
             "tag": {
@@ -2222,8 +2222,8 @@
           "elements": [],
           "widgetType": "e-heading",
           "styles": {
-            "e-5d8c0ab4f3844c26-680578d": {
-              "id": "e-5d8c0ab4f3844c26-680578d",
+            "e-1c75f9c71d3712fb-06a2145": {
+              "id": "e-1c75f9c71d3712fb-06a2145",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -2271,13 +2271,13 @@
           "version": "0.0"
         },
         {
-          "id": "88ab9ad4d62b04d0",
+          "id": "b0b1adbc788389f0",
           "elType": "widget",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-88ab9ad4d62b04d0-b13a075"
+                "e-b0b1adbc788389f0-ee85c5e"
               ]
             },
             "paragraph": {
@@ -2288,8 +2288,8 @@
           "elements": [],
           "widgetType": "e-paragraph",
           "styles": {
-            "e-88ab9ad4d62b04d0-b13a075": {
-              "id": "e-88ab9ad4d62b04d0-b13a075",
+            "e-b0b1adbc788389f0-ee85c5e": {
+              "id": "e-b0b1adbc788389f0-ee85c5e",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -2333,13 +2333,13 @@
           "version": "0.0"
         },
         {
-          "id": "76ba362d22f456ff",
+          "id": "a8dcfca7f7e85352",
           "elType": "widget",
           "settings": {
             "classes": {
               "$$type": "classes",
               "value": [
-                "e-76ba362d22f456ff-6be84fb"
+                "e-a8dcfca7f7e85352-3fa13c3"
               ]
             },
             "text": {
@@ -2363,8 +2363,8 @@
           "elements": [],
           "widgetType": "e-button",
           "styles": {
-            "e-76ba362d22f456ff-6be84fb": {
-              "id": "e-76ba362d22f456ff-6be84fb",
+            "e-a8dcfca7f7e85352-3fa13c3": {
+              "id": "e-a8dcfca7f7e85352-3fa13c3",
               "type": "class",
               "label": "preset",
               "variants": [
@@ -2446,8 +2446,8 @@
       ],
       "isInner": false,
       "styles": {
-        "e-b5a13138dab77a0c-b529900": {
-          "id": "e-b5a13138dab77a0c-b529900",
+        "e-60a97615b279b5cf-025073e": {
+          "id": "e-60a97615b279b5cf-025073e",
           "type": "class",
           "label": "preset",
           "variants": [
