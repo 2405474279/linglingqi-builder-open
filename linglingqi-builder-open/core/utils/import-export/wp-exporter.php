@@ -330,7 +330,7 @@ class WP_Exporter {
 	 *
 	 * @return string
 	 */
-	private function wxr_authors_list( array $post_ids = null ) {
+	private function wxr_authors_list( ?array $post_ids = null ) {
 		$result = '';
 
 		if ( ! empty( $post_ids ) ) {

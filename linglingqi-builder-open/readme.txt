@@ -2,7 +2,7 @@
 Tags: builder, drag-and-drop, editor, layout
 Requires at least: 6.8
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.1-rc.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -19,6 +19,11 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 3. 添加组件并预览，保存草稿或发布。
 
 == Changelog ==
+
+= 1.4.1-rc.1 =
+* 适配 WordPress 7.2 媒体弹窗使用的原生文档隔离 API，保留旧版回退。
+* 编辑器启动不再预取全站样式类用量。优化空样式类统计、文档批处理计数和站内预设目录。
+* 显式声明 WXR 导出参数可空，兼容 PHP 8.4 及后续版本的类型规则。
 
 = 1.4.0 =
 * 正式提供 V4 原子规格表、原子列表及产品详情、资质与能力、询价入口三套本地预设。

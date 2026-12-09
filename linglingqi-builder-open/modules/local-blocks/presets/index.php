@@ -23,6 +23,20 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+$presets = array(
+	'image-text'      => array( 'title' => __( '图文双栏', 'elementor' ) ),
+	'cards'           => array( 'title' => __( '三列图文卡片', 'elementor' ) ),
+	'image-wall'      => array( 'title' => __( '图片墙', 'elementor' ) ),
+	'cta'             => array( 'title' => __( '双按钮 CTA', 'elementor' ) ),
+	'product-details' => array( 'title' => __( '产品详情', 'elementor' ) ),
+	'capabilities'    => array( 'title' => __( '资质与能力', 'elementor' ) ),
+	'inquiry'         => array( 'title' => __( '询价入口', 'elementor' ) ),
+);
+
+if ( ! ( $include_models ?? true ) ) {
+	return $presets;
+}
+
 // The library creates fresh element and local-style IDs when it inserts a preset.
 $next_id = 0;
 $node = static function ( string $type, array $settings, array $props, array $children = [], array $mobile = [] ) use ( &$next_id ): array {
@@ -324,34 +338,12 @@ $product = $flex( [
 	'padding' => $padding( 16, 12 ),
 ], 'section' );
 
-return [
-	'image-text' => [
-		'title' => __( '图文双栏', 'elementor' ),
-		'model' => $image_text,
-	],
-	'cards' => [
-		'title' => __( '三列图文卡片', 'elementor' ),
-		'model' => $flex( $cards, $three_columns, $single_column, 'section' ),
-	],
-	'image-wall' => [
-		'title' => __( '图片墙', 'elementor' ),
-		'model' => $flex( $tiles, $three_columns, $single_column, 'section' ),
-	],
-	'cta' => [
-		'title' => __( '双按钮 CTA', 'elementor' ),
-		'model' => $cta,
-	],
-	'product-details' => [
-		'title' => __( '产品详情', 'elementor' ),
-		'model' => $product,
-	],
-	'capabilities' => [
-		'title' => __( '资质与能力', 'elementor' ),
-		'model' => $capabilities,
-	],
-	'inquiry' => [
-		'title' => __( '询价入口', 'elementor' ),
-		'model' => $inquiry,
-	],
-];
+$presets['image-text']['model']      = $image_text;
+$presets['cards']['model']           = $flex( $cards, $three_columns, $single_column, 'section' );
+$presets['image-wall']['model']      = $flex( $tiles, $three_columns, $single_column, 'section' );
+$presets['cta']['model']             = $cta;
+$presets['product-details']['model'] = $product;
+$presets['capabilities']['model']    = $capabilities;
+$presets['inquiry']['model']         = $inquiry;
 
+return $presets;

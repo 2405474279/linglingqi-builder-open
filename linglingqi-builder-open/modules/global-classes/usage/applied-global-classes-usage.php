@@ -99,6 +99,10 @@ class Applied_Global_Classes_Usage {
 		$this->class_usages = [];
 
 		$class_ids = array_keys( Global_Classes_Repository::make()->all_labels() );
+		if ( empty( $class_ids ) ) {
+			return;
+		}
+
 		$class_id_set = array_fill_keys( $class_ids, true );
 
 		Plugin::$instance->db->iterate_elementor_documents(

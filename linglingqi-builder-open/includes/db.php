@@ -290,6 +290,7 @@ class DB {
 				'meta_value' => 'builder',
 				'offset' => $processed_posts,
 				'fields' => 'ids',
+				'no_found_rows'  => true,
 			] );
 
 			$query = new \WP_Query( $args );

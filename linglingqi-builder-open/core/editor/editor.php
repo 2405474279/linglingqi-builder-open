@@ -627,9 +627,9 @@ class Editor {
 	public static function should_use_document_isolation_policy() {
 		if ( ! is_ssl() ) {
 			$raw_host = isset( $_SERVER['HTTP_HOST'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_HOST'] ) ) : '';
-			$host = strtolower( (string) strtok( $raw_host, ':' ) );
+			$host     = strtolower( (string) wp_parse_url( 'http://' . $raw_host, PHP_URL_HOST ) );
 
-			if ( 'localhost' !== $host && ! str_ends_with( $host, '.localhost' ) ) {
+			if ( ! in_array( $host, array( 'localhost', '127.0.0.1', '[::1]' ), true ) && ! str_ends_with( $host, '.localhost' ) ) {
 				return false;
 			}
 		}
@@ -656,6 +656,12 @@ class Editor {
 	 */
 	public static function send_document_isolation_policy_header() {
 		if ( ! self::should_use_document_isolation_policy() || headers_sent() ) {
+			return;
+		}
+
+		if ( function_exists( 'wp_send_document_isolation_policy_header' ) ) {
+			// WordPress 7.2 also tracks isolation for the native media modal.
+			wp_send_document_isolation_policy_header();
 			return;
 		}
 

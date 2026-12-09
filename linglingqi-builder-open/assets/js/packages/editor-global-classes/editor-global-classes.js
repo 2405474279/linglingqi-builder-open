@@ -3074,11 +3074,6 @@ react = __toESM(react);
 		});
 		return { prefetchClassesUsage };
 	}
-	var PrefetchCssClassUsage = () => {
-		const { prefetchClassesUsage } = usePrefetchCssClassUsage();
-		prefetchClassesUsage();
-		return null;
-	};
 
 //#endregion
 //#region packages/packages/core/editor-global-classes/src/components/class-manager/class-manager-button.tsx
@@ -3259,10 +3254,6 @@ react = __toESM(react);
 		(0, _elementor_editor.injectIntoLogic)({
 			id: "global-classes-import-listener",
 			component: GlobalStylesImportListener
-		});
-		(0, _elementor_editor.injectIntoLogic)({
-			id: "global-classes-prefetch-css-class-usage",
-			component: PrefetchCssClassUsage
 		});
 		(0, _elementor_editor_editing_panel.injectIntoCssClassConvert)({
 			id: "global-classes-convert-from-local-class",

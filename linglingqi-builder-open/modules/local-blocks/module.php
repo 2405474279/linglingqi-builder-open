@@ -151,7 +151,13 @@ final class Module extends Base_Module {
 		];
 	}
 
-	private function get_presets(): array {
+	/**
+	 * Load preset labels, with native models when preparing an insertion.
+	 *
+	 * @param bool $include_models Whether to build the native element trees.
+	 * @return array
+	 */
+	private function get_presets( bool $include_models = true ): array {
 		$index = __DIR__ . '/presets/index.php';
 
 		return is_readable( $index ) ? require $index : [];
@@ -171,7 +177,7 @@ final class Module extends Base_Module {
 
 		$presets = [];
 
-		foreach ( $this->get_presets() as $slug => $preset ) {
+		foreach ( $this->get_presets( false ) as $slug => $preset ) {
 			$presets[] = [
 				'slug' => $slug,
 				'title' => $preset['title'],
